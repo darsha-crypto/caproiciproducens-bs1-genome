@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the Data Descriptor below."
+title: "Complete genome, transcriptome reads and pangenome of the caproate-producing bacterium Caproiciproducens galactitolivorans BS-1T: code and tables"
+type: software
+license: MIT
+repository-code: "https://github.com/darsha-crypto/caproiciproducens-bs1-genome"
+authors:
+  - family-names: Prabhaharan
+    given-names: Darsha
+    affiliation: "Department of Chemical Engineering, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Sasidharan Nair
+    given-names: Pranav
+    affiliation: "Department of Chemical Engineering, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Kim
+    given-names: Hyunjin
+    affiliation: "Department of Geosciences, University of Tübingen, Tübingen, Germany"
+  - family-names: Jeon
+    given-names: Byeoung Seong
+    affiliation: "Center of Convergence Bioceramic Materials, Korea Institute of Ceramic Engineering & Technology, Cheongju, Republic of Korea"
+  - family-names: Sang
+    given-names: Byoung-In
+    affiliation: "Department of Chemical Engineering, Hanyang University, Seoul, Republic of Korea"
+keywords: [Caproiciproducens, chain elongation, caproate, reverse beta-oxidation, genome, transcriptome, pangenome, PacBio, KBase]
+preferred-citation:
+  type: article
+  title: "Complete genome, transcriptome reads and pangenome of the caproate-producing bacterium Caproiciproducens galactitolivorans BS-1T"
+  journal: "Scientific Data"
+  year: 2026
+  authors:
+    - family-names: Prabhaharan
+      given-names: Darsha
+    - family-names: Sasidharan Nair
+      given-names: Pranav
+    - family-names: Kim
+      given-names: Hyunjin
+    - family-names: Jeon
+      given-names: Byeoung Seong
+    - family-names: Sang
+      given-names: Byoung-In

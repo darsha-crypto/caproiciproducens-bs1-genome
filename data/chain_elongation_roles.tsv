@@ -1,0 +1,38 @@
+group	gene	description	regex	exclude
+Galactitol uptake and tagatose pathway	gatA	Galactitol PTS, IIA	PTS system, galactitol-specific IIA
+Galactitol uptake and tagatose pathway	gatB	Galactitol PTS, IIB	PTS system, galactitol-specific IIB
+Galactitol uptake and tagatose pathway	gatC	Galactitol PTS, IIC	PTS system, galactitol-specific IIC
+Galactitol uptake and tagatose pathway	gatD	Galactitol-1-phosphate 5-dehydrogenase	Galactitol-1-phosphate 5-dehydrogenase
+Galactitol uptake and tagatose pathway	agaZ	Tagatose-6-phosphate kinase	Tagatose-6-phosphate kinase
+Galactitol uptake and tagatose pathway	kbaY	Tagatose-1,6-bisphosphate aldolase	Tagatose[- ]1,6-bisphosphate aldolase
+Pyruvate and lactate metabolism	pfor	Pyruvate:ferredoxin oxidoreductase	^Pyruvate-flavodoxin oxidoreductase|Pyruvate:ferredoxin oxidoreductase, alpha subunit
+Pyruvate and lactate metabolism	pflB	Pyruvate formate-lyase	^Pyruvate formate-lyase \(EC
+Pyruvate and lactate metabolism	ldh	L-lactate dehydrogenase	^L-lactate dehydrogenase( \(EC 1\.1\.1\.27\))?$
+Pyruvate and lactate metabolism	lctP	L-lactate permease	L-lactate permease
+Reverse β-oxidation (chain elongation)	thl	Acetyl-CoA acetyltransferase (thiolase)	Acetyl-CoA acetyltransferase|^3-ketoacyl-CoA thiolase
+Reverse β-oxidation (chain elongation)	hbd	3-Hydroxybutyryl-CoA dehydrogenase	^3-hydroxybutyryl-CoA dehydrogenase
+Reverse β-oxidation (chain elongation)	crt	Crotonase (3-hydroxybutyryl-CoA dehydratase)	^3-hydroxybutyryl-CoA dehydratase|^Enoyl-CoA hydratase \(EC 4\.2\.1\.17\)$
+Reverse β-oxidation (chain elongation)	bcd	Butyryl-CoA dehydrogenase	^Butyryl-CoA dehydrogenase|^Electron bifurcating butyryl-CoA dehydrogenase \(NAD\+, ferredoxin\)|^Acyl-CoA dehydrogenase, short-chain specific
+Reverse β-oxidation (chain elongation)	etfA	Electron-transfer flavoprotein α	Electron bifurcating butyryl-CoA dehydrogenase, electron transfer flavoprotein alpha|^Electron transfer flavoprotein, alpha subunit
+Reverse β-oxidation (chain elongation)	etfB	Electron-transfer flavoprotein β	Electron bifurcating butyryl-CoA dehydrogenase, electron transfer flavoprotein beta|^Electron transfer flavoprotein, beta subunit
+Reverse β-oxidation (chain elongation)	cat	Acyl-CoA:acetate CoA-transferase	4-hydroxybutyrate coenzyme A transferase|Acyl-CoA:acetate CoA-transferase|butyryl-CoA:acetate CoA-transferase|^Coenzyme A transferase$
+Acid and alcohol formation	pta	Phosphate acetyltransferase	^Phosphate acetyltransferase
+Acid and alcohol formation	ack	Acetate kinase	^Acetate kinase
+Acid and alcohol formation	ptb	Phosphate butyryltransferase	[Pp]hosphotransbutyrylase|[Pp]hosphate butyryltransferase
+Acid and alcohol formation	buk	Butyrate kinase	[Bb]utyrate kinase
+Acid and alcohol formation	adhE	Bifunctional aldehyde-alcohol dehydrogenase	Acetaldehyde dehydrogenase \(EC 1\.2\.1\.10\) / Alcohol dehydrogenase|aldehyde-alcohol dehydrogenase
+Acid and alcohol formation	adh	Alcohol/butanol dehydrogenase	^Alcohol dehydrogenase \(EC 1\.1\.1\.1\)$|butanol dehydrogenase|^Iron-containing alcohol dehydrogenase
+Energy conservation	rnfA	Rnf complex A	^Electron transport complex protein RnfA
+Energy conservation	rnfB	Rnf complex B	^Electron transport complex protein RnfB
+Energy conservation	rnfC	Rnf complex C	^Electron transport complex protein RnfC
+Energy conservation	rnfD	Rnf complex D	^Electron transport complex protein RnfD
+Energy conservation	rnfE	Rnf complex E	^Electron transport complex protein RnfE
+Energy conservation	rnfG	Rnf complex G	^Electron transport complex protein RnfG
+Energy conservation	echA	Energy-converting hydrogenase A	Energy-conserving hydrogenase \(ferredoxin\), subunit A
+Energy conservation	echE	Energy-converting hydrogenase E	Energy-conserving hydrogenase \(ferredoxin\), subunit E
+Energy conservation	hydA	Bifurcating [FeFe]-hydrogenase α	Bifurcating \[FeFe\] hydrogenase, alpha subunit|Electron-bifurcating \[FeFe\]-hydrogenase subunit A
+Energy conservation	hydB	Bifurcating [FeFe]-hydrogenase β	Bifurcating \[FeFe\] hydrogenase, beta subunit|Electron-bifurcating \[FeFe\]-hydrogenase subunit B
+Energy conservation	hydC	Bifurcating [FeFe]-hydrogenase γ	Bifurcating \[FeFe\] hydrogenase, gamma subunit|Electron-bifurcating \[FeFe\]-hydrogenase subunit C
+Energy conservation	nfnA	Nfn transhydrogenase A	NADH-dependent reduced ferredoxin:NADP\+ oxidoreductase subunit A
+Energy conservation	nfnB	Nfn transhydrogenase B	NADH-dependent reduced ferredoxin:NADP\+ oxidoreductase subunit B
+Energy conservation	atpA	ATP synthase, catalytic subunit	^ATP synthase alpha chain|^V-type ATP synthase subunit A

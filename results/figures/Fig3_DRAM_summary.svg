@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="567.788008pt" height="254.48168pt" viewBox="0 0 567.788008 254.48168" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T10:47:37.906521</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 254.48168 
+L 567.788008 254.48168 
+L 567.788008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 219.239297 227.112246 
+L 359.207297 227.112246 
+L 359.207297 19.752246 
+L 219.239297 19.752246 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 219.239297 224.096101 
+L 229.237011 224.096101 
+L 229.237011 211.277482 
+L 219.239297 211.277482 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 219.239297 205.245192 
+L 240.772835 205.245192 
+L 240.772835 192.426573 
+L 219.239297 192.426573 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 219.239297 186.394282 
+L 244.688024 186.394282 
+L 244.688024 173.575664 
+L 219.239297 173.575664 
+z
+" clip-path="url(#paab2c74183)" style="fill: #d08c2f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 219.239297 167.543373 
+L 254.231297 167.543373 
+L 254.231297 154.724755 
+L 219.239297 154.724755 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 219.239297 148.692464 
+L 254.231297 148.692464 
+L 254.231297 135.873846 
+L 219.239297 135.873846 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 219.239297 129.841555 
+L 275.226497 129.841555 
+L 275.226497 117.022937 
+L 219.239297 117.022937 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 219.239297 110.990646 
+L 279.225583 110.990646 
+L 279.225583 98.172028 
+L 219.239297 98.172028 
+z
+" clip-path="url(#paab2c74183)" style="fill: #1f6f8b"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 219.239297 92.139737 
+L 299.221011 92.139737 
+L 299.221011 79.321119 
+L 219.239297 79.321119 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 219.239297 73.288828 
+L 321.034206 73.288828 
+L 321.034206 60.47021 
+L 219.239297 60.47021 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 219.239297 54.437919 
+L 328.103297 54.437919 
+L 328.103297 41.619301 
+L 219.239297 41.619301 
+z
+" clip-path="url(#paab2c74183)" style="fill: #d08c2f"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 219.239297 35.58701 
+L 328.103297 35.58701 
+L 328.103297 22.768392 
+L 219.239297 22.768392 
+z
+" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="md3f154a0b2" d="M 0 0 
+L 0 -2 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md3f154a0b2" x="219.239297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: middle" x="219.239297" y="235.344424" transform="rotate(-0 219.239297 235.344424)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#md3f154a0b2" x="254.231297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: middle" x="254.231297" y="235.344424" transform="rotate(-0 254.231297 235.344424)">25</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#md3f154a0b2" x="289.223297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: middle" x="289.223297" y="235.344424" transform="rotate(-0 289.223297 235.344424)">50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#md3f154a0b2" x="324.215297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: middle" x="324.215297" y="235.344424" transform="rotate(-0 324.215297 235.344424)">75</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#md3f154a0b2" x="359.207297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: middle" x="359.207297" y="235.344424" transform="rotate(-0 359.207297 235.344424)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 7px; font-family: 'Liberation Sans'; text-anchor: middle" x="289.223297" y="245.808535" transform="rotate(-0 289.223297 245.808535)">Module completeness (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6"/>
+     <g id="text_7">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="220.05288" transform="rotate(-0 215.739297 220.05288)">Hydroxypropionate-hydroxybutylate cycle</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="201.201971" transform="rotate(-0 215.739297 201.201971)">Dicarboxylate–hydroxybutyrate cycle</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="182.351062" transform="rotate(-0 215.739297 182.351062)">NADH:quinone oxidoreductase (complex I)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="163.500153" transform="rotate(-0 215.739297 163.500153)">Citrate cycle (TCA cycle)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="144.649244" transform="rotate(-0 215.739297 144.649244)">Entner-Doudoroff pathway, glucose-6P =&gt; glyceraldehyde-3P + pyruvate</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="125.798335" transform="rotate(-0 215.739297 125.798335)">Reductive citrate cycle (Arnon–Buchanan)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="106.947426" transform="rotate(-0 215.739297 106.947426)">Reductive acetyl-CoA pathway (Wood–Ljungdahl)</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="88.096517" transform="rotate(-0 215.739297 88.096517)">Pentose phosphate pathway</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="69.245608" transform="rotate(-0 215.739297 69.245608)">Reductive pentose phosphate cycle (Calvin)</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="50.394699" transform="rotate(-0 215.739297 50.394699)">V/A-type ATP synthase (complex V)</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: end" x="215.739297" y="31.54379" transform="rotate(-0 215.739297 31.54379)">Glycolysis (Embden–Meyerhof), glucose → pyruvate</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 219.239297 227.112246 
+L 219.239297 19.752246 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 219.239297 227.112246 
+L 359.207297 227.112246 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="232.036371" y="219.36892" transform="rotate(-0 232.036371 219.36892)">7%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="243.572195" y="200.518011" transform="rotate(-0 243.572195 200.518011)">15%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="247.487384" y="181.667102" transform="rotate(-0 247.487384 181.667102)">18%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="257.030657" y="162.816193" transform="rotate(-0 257.030657 162.816193)">25%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="257.030657" y="143.965284" transform="rotate(-0 257.030657 143.965284)">25%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="278.025857" y="125.114375" transform="rotate(-0 278.025857 125.114375)">40%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="282.024943" y="106.263466" transform="rotate(-0 282.024943 106.263466)">43%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="302.020371" y="87.412557" transform="rotate(-0 302.020371 87.412557)">57%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="323.833566" y="68.561648" transform="rotate(-0 323.833566 68.561648)">73%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="330.902657" y="49.710739" transform="rotate(-0 330.902657 49.710739)">78%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.5px; font-family: 'Liberation Sans'; text-anchor: start" x="330.902657" y="30.85983" transform="rotate(-0 330.902657 30.85983)">78%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: start" x="48.478337" y="13.752246" transform="rotate(-0 48.478337 13.752246)">a</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_16">
+     <path d="M 264.233177 201.991611 
+L 276.833177 201.991611 
+L 276.833177 197.581611 
+L 264.233177 197.581611 
+z
+" style="fill: #1f6f8b; stroke: #1f6f8b; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <!-- C$_1$ fixation (acetyl-CoA pathways) -->
+     <g transform="translate(281.873177 201.991611)">
+      <text>
+       <tspan x="0" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">C</tspan>
+       <tspan x="7.584358" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'"> </tspan>
+       <tspan x="9.333839" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">f</tspan>
+       <tspan x="11.08332" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">i</tspan>
+       <tspan x="12.482292" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">x</tspan>
+       <tspan x="15.630729" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">a</tspan>
+       <tspan x="19.132758" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">t</tspan>
+       <tspan x="20.88224" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">i</tspan>
+       <tspan x="22.281211" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">o</tspan>
+       <tspan x="25.783241" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">n</tspan>
+       <tspan x="29.28527" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'"> </tspan>
+       <tspan x="31.034751" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">(</tspan>
+       <tspan x="33.13166" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">a</tspan>
+       <tspan x="36.633689" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">c</tspan>
+       <tspan x="39.782127" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">e</tspan>
+       <tspan x="43.284156" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">t</tspan>
+       <tspan x="45.033637" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">y</tspan>
+       <tspan x="48.182075" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">l</tspan>
+       <tspan x="49.581046" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">-</tspan>
+       <tspan x="51.677955" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">C</tspan>
+       <tspan x="56.225364" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">o</tspan>
+       <tspan x="59.727393" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">A</tspan>
+       <tspan x="63.92736" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'"> </tspan>
+       <tspan x="65.676841" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">p</tspan>
+       <tspan x="69.178871" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">a</tspan>
+       <tspan x="72.6809" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">t</tspan>
+       <tspan x="74.430381" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">h</tspan>
+       <tspan x="77.932411" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">w</tspan>
+       <tspan x="82.47982" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">a</tspan>
+       <tspan x="85.981849" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">y</tspan>
+       <tspan x="89.130287" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">s</tspan>
+       <tspan x="92.278724" y="-0.4375" style="font-size: 6.3px; font-family: 'Liberation Sans'">)</tspan>
+       <tspan x="4.607702" y="0.507497" style="font-size: 4.41px; font-family: 'DejaVu Sans'">1</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="patch_17">
+     <path d="M 264.233177 211.054014 
+L 276.833177 211.054014 
+L 276.833177 206.644014 
+L 264.233177 206.644014 
+z
+" style="fill: #6a9f58; stroke: #6a9f58; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 6.3px; font-family: 'Liberation Sans'; text-anchor: start" x="281.873177" y="211.054014" transform="rotate(-0 281.873177 211.054014)">Central carbon metabolism</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 264.233177 220.116416 
+L 276.833177 220.116416 
+L 276.833177 215.706416 
+L 264.233177 215.706416 
+z
+" style="fill: #d08c2f; stroke: #d08c2f; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 6.3px; font-family: 'Liberation Sans'; text-anchor: start" x="281.873177" y="220.116416" transform="rotate(-0 281.873177 220.116416)">ETC complexes</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_19">
+    <path d="M 386.838017 68.896566 
+L 392.825537 68.896566 
+L 392.825537 59.772726 
+L 386.838017 59.772726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 386.838017 100.000566 
+L 392.825537 100.000566 
+L 392.825537 90.876726 
+L 386.838017 90.876726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 386.838017 115.552566 
+L 392.825537 115.552566 
+L 392.825537 106.428726 
+L 386.838017 106.428726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 386.838017 146.656566 
+L 392.825537 146.656566 
+L 392.825537 137.532726 
+L 386.838017 137.532726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 386.838017 162.208566 
+L 392.825537 162.208566 
+L 392.825537 153.084726 
+L 386.838017 153.084726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 386.838017 177.760566 
+L 392.825537 177.760566 
+L 392.825537 168.636726 
+L 386.838017 168.636726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 386.838017 193.312566 
+L 392.825537 193.312566 
+L 392.825537 184.188726 
+L 386.838017 184.188726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 386.838017 208.864566 
+L 392.825537 208.864566 
+L 392.825537 199.740726 
+L 386.838017 199.740726 
+z
+" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Liberation Sans'; text-anchor: start" x="385.127297" y="31.433251" transform="rotate(-0 385.127297 31.433251)">Functions detected by DRAM</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="385.127297" y="50.59417" transform="rotate(-0 385.127297 50.59417)">Carbohydrate-active enzymes</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="66.042654" transform="rotate(-0 396.246977 66.042654)">Arabinan degradation</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="385.127297" y="81.69817" transform="rotate(-0 385.127297 81.69817)">Acetate metabolism</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="97.146654" transform="rotate(-0 396.246977 97.146654)">Acetate kinase (ackA; DRAM: acetate =&gt; methane, pt 2)</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'" transform="translate(396.246977 109.107004)">Phosphate acetyltransferase (pta; DRAM: acetate =&gt;</text>
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'" transform="translate(396.246977 116.290304)">methane, pt 3)</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #333333" x="385.127297" y="128.35417" transform="rotate(-0 385.127297 128.35417)">SCFA and alcohol conversions</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="143.802654" transform="rotate(-0 396.246977 143.802654)">Propionate, part 2</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="159.354654" transform="rotate(-0 396.246977 159.354654)">Acetate, part 1</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="174.906654" transform="rotate(-0 396.246977 174.906654)">Acetate, part 2</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="190.458654" transform="rotate(-0 396.246977 190.458654)">L-lactate (ldh)</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.6px; font-family: 'Liberation Sans'; text-anchor: start" x="396.246977" y="206.010654" transform="rotate(-0 396.246977 206.010654)">Pyruvate → acetyl-CoA + formate (pflB)</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6px; font-family: 'Liberation Sans'; fill: #555555" transform="translate(385.127297 227.782917)">Not detected: 79 other DRAM modules and functions</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans'; fill: #555555" transform="translate(385.127297 234.313191)">(CAZymes, sulfur and other N metabolism, reductases,</text>
+    <text style="font-size: 6px; font-family: 'Liberation Sans'; fill: #555555" transform="translate(385.127297 240.843464)">photosynthesis, other SCFA/alcohol conversions).</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: start" x="385.127297" y="13.752246" transform="rotate(-0 385.127297 13.752246)">b</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paab2c74183">
+   <rect x="219.239297" y="19.752246" width="139.968" height="207.36"/>
+  </clipPath>
+  <clipPath id="pfdcf29f474">
+   <rect x="385.127297" y="19.752246" width="171.072" height="207.36"/>
+  </clipPath>
+ </defs>
+</svg>

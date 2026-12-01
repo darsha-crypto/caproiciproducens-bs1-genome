@@ -1,0 +1,11 @@
+Genome	Assembly accession	KBase ref	Genes	Genes in homolog families	Genes not in homolog families (singletons)	Homolog families	Protein-coding genes in pangenome	Gene families	Core families	Accessory families	Singleton families (genome-specific)	Genes in singleton families
+Caproiciproducens galactitolivorans BS-1T	GCA_008807115.1	187207/578/1	2731	2424	307	2323	2731	2630	1180	1128	322	341
+Caproiciproducens galactitolivorans (unnamed)	GCF_029266045.1	187207/507/2	2500	2220	280	2195	2500	2475	1180	1015	280	280
+Caproiciproducens galactitolivorans YR-4	GCF_026672255.1	187207/548/1	2957	2386	571	2313	2957	2884	1180	1126	578	592
+Caproiciproducens puteiluti R1T	GCF_052442865.1	187207/499/2	4047	3350	697	3124	4047	3821	1180	1927	714	733
+Caproiciproducens lactatisolvens R2T	GCF_052443335.1	187207/500/2	3323	3033	290	2924	3323	3214	1180	1741	293	296
+Caproiciproducens sp. CPB-2	GCF_036287215.1	187207/511/2	3653	3208	445	3076	3653	3521	1180	1893	448	466
+Caproiciproducens faecalis AGMB10547T	GCF_019448085.1	187207/506/2	3022	2635	387	2538	3022	2925	1180	1345	400	413
+Caproiciproducens sp. NJN-50	GCF_004103755.1	187207/546/2	3575	2686	889	2461	3575	3350	1180	1250	920	969
+Caproiciproducens sp. LBM24188	GCF_054130445.1	187207/550/1	3090	2331	759	2168	3090	2927	1180	966	781	809
+Caproicibacter fermentans 7D4C2	GCF_014303955.1	187207/504/2	4356	3051	1305	2735	4356	4040	1180	1507	1353	1421

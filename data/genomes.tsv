@@ -1,0 +1,11 @@
+key	kbase_ref	species	strain	assembly_accession	assembly_level	contigs	genome_size_bp	gc_percent	isolation_source	type_material	set	kbase_gene_count
+BS-1T	187207/578/1	Caproiciproducens galactitolivorans	BS-1T	GCA_008807115.1	Complete Genome	2	2622912	48.1	anaerobic digestion reactor, wastewater treatment plant (Korea)	type strain	pangenome	2731
+HS	187207/507/2	Caproiciproducens galactitolivorans	(unnamed)	GCF_029266045.1	Contig	28	2408423	48.5	hot spring sediment (Yunnan, China)		pangenome	2500
+YR-4	187207/548/1	Caproiciproducens galactitolivorans	YR-4	GCF_026672255.1	Contig	31	2894293	48.5	pit mud (Yibin, China)		pangenome	2957
+R1	187207/499/2	Caproiciproducens puteiluti	R1T	GCF_052442865.1	Complete Genome	1	3941529	51.5	pit mud (China)	type strain	pangenome	4047
+R2	187207/500/2	Caproiciproducens lactatisolvens	R2T	GCF_052443335.1	Complete Genome	1	3190996	52.5	pit mud (China)	type strain	pangenome	3323
+CPB-2	187207/511/2	Caproiciproducens sp.	CPB-2	GCF_036287215.1	Complete Genome	1	3446181	52.0	pit mud (Yibin, China)		pangenome	3653
+AGMB10547	187207/506/2	Caproiciproducens faecalis	AGMB10547T	GCF_019448085.1	Contig	9	3007702	49.0	cattle feces (Korea)	type strain	pangenome	3022
+NJN-50	187207/546/2	Caproiciproducens sp.	NJN-50	GCF_004103755.1	Complete Genome	1	3308050	54.0	pit mud (Sichuan, China)		pangenome	3575
+LBM24188	187207/550/1	Caproiciproducens sp.	LBM24188	GCF_054130445.1	Complete Genome	1	2992167	48.5	pit clay (Wuxi, China)		pangenome	3090
+7D4C2	187207/504/2	Caproicibacter fermentans	7D4C2	GCF_014303955.1	Complete Genome	1	3947358	51.5	chain-elongating bioreactor (Tübingen, Germany)		pangenome	4356

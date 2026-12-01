@@ -1,0 +1,5 @@
+ref GCA_008807115.1.fna 2622912 bp in 2 seqs; query CG_SRA_flye_contigs.fasta 2631980 bp
+ref covered 2599996 bp (99.126%); query aligned 2624462 bp (99.714%)
+SNPs 13; insertions 171; deletions 29; indel bp 215; homopolymer indels 84; identity 99.9913%
+CP041369.1 2600032 uncovered >=500bp: []
+CP041368.1 22880 uncovered >=500bp: [(0, 22880, 22880)]

@@ -1,0 +1,24 @@
+COG category	Description	core (%)	accessory (%)	singleton (%)
+J	Translation, ribosomal structure and biogenesis	18.0	2.2	5.0
+K	Transcription	5.7	11.8	10.6
+L	Replication, recombination and repair	6.6	3.7	4.5
+D	Cell cycle control, cell division, chromosome partitioning	3.8	1.1	2.0
+V	Defense mechanisms	1.9	4.1	5.1
+T	Signal transduction mechanisms	5.1	5.9	7.5
+M	Cell wall/membrane/envelope biogenesis	7.1	4.8	6.2
+N	Cell motility	2.5	1.0	0.1
+Z	Cytoskeleton	0.0	0.0	0.1
+W	Extracellular structures	0.0	0.0	0.0
+U	Intracellular trafficking, secretion, and vesicular transport	1.6	0.8	0.6
+O	Posttranslational modification, protein turnover, chaperones	3.8	2.7	2.1
+X	Mobilome: prophages, transposons	0.3	2.3	2.6
+C	Energy production and conversion	4.2	6.6	5.3
+G	Carbohydrate transport and metabolism	4.3	17.5	18.3
+E	Amino acid transport and metabolism	10.9	10.2	8.0
+F	Nucleotide transport and metabolism	5.3	1.8	1.6
+H	Coenzyme transport and metabolism	4.1	4.8	3.0
+I	Lipid transport and metabolism	4.0	3.0	4.7
+P	Inorganic ion transport and metabolism	3.1	5.6	3.4
+Q	Secondary metabolites biosynthesis, transport and catabolism	0.2	1.2	0.9
+R	General function prediction only	4.7	5.3	5.7
+S	Function unknown	2.9	3.5	2.8

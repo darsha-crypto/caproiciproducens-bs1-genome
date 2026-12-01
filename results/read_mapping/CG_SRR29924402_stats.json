@@ -1,0 +1,28 @@
+{
+ "reads": 175595,
+ "bases": 1279271070,
+ "mapped_reads": 165686,
+ "pct_reads_mapped": 94.35690082291637,
+ "mapped_bases": 1250523866,
+ "pct_bases_mapped": 97.75284498538687,
+ "identity_matches_over_block": 84.29311572841533,
+ "mapq0_reads": 421,
+ "genome_bp": 2622912,
+ "mean_depth": 336.34751184942536,
+ "median_depth": 327,
+ "sd_depth": 91.81873585494864,
+ "min_depth": 1,
+ "max_depth": 592,
+ "pct_ge10x": 99.98356788180465,
+ "pct_within_50pct_of_mean": 94.81316948490837,
+ "per_contig": {
+  "CP041369.1": {
+   "length": 2600032,
+   "mean": 338.25786451859057
+  },
+  "CP041368.1": {
+   "length": 22880,
+   "mean": 119.25930944055943
+  }
+ }
+}

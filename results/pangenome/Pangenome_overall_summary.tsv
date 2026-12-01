@@ -1,0 +1,10 @@
+metric	value
+genomes	10
+protein-coding genes	33254
+gene families	10685
+core families (all genomes)	1180
+accessory families	3416
+singleton families (one genome)	6089
+families with more than one gene (KBase 'homolog families')	4755
+families with one gene (KBase 'singleton families')	5930
+families with a COG assignment	5037

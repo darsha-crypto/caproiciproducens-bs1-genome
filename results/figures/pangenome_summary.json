@@ -1,0 +1,91 @@
+{
+ "families": 10685,
+ "classes": {
+  "accessory": 3416,
+  "core": 1180,
+  "singleton": 6089
+ },
+ "genes_total": 33254,
+ "per_genome": {
+  "Caproiciproducens sp. NJN-50": {
+   "genes": 3575,
+   "fams": 3350,
+   "core": 1180,
+   "acc": 1250,
+   "sing": 920,
+   "sing_genes": 969
+  },
+  "Caproiciproducens lactatisolvens R2T": {
+   "genes": 3323,
+   "fams": 3214,
+   "core": 1180,
+   "acc": 1741,
+   "sing": 293,
+   "sing_genes": 296
+  },
+  "Caproicibacter fermentans 7D4C2": {
+   "genes": 4356,
+   "fams": 4040,
+   "core": 1180,
+   "acc": 1507,
+   "sing": 1353,
+   "sing_genes": 1421
+  },
+  "Caproiciproducens sp. YR-4": {
+   "genes": 2957,
+   "fams": 2884,
+   "core": 1180,
+   "acc": 1126,
+   "sing": 578,
+   "sing_genes": 592
+  },
+  "Caproiciproducens galactitolivorans BS-1T": {
+   "genes": 2731,
+   "fams": 2630,
+   "core": 1180,
+   "acc": 1128,
+   "sing": 322,
+   "sing_genes": 341
+  },
+  "Caproiciproducens galactitolivorans hot-spring isolate": {
+   "genes": 2500,
+   "fams": 2475,
+   "core": 1180,
+   "acc": 1015,
+   "sing": 280,
+   "sing_genes": 280
+  },
+  "Caproiciproducens sp. CPB-2": {
+   "genes": 3653,
+   "fams": 3521,
+   "core": 1180,
+   "acc": 1893,
+   "sing": 448,
+   "sing_genes": 466
+  },
+  "Caproiciproducens sp. LBM24188": {
+   "genes": 3090,
+   "fams": 2927,
+   "core": 1180,
+   "acc": 966,
+   "sing": 781,
+   "sing_genes": 809
+  },
+  "Caproiciproducens faecalis AGMB10547T": {
+   "genes": 3022,
+   "fams": 2925,
+   "core": 1180,
+   "acc": 1345,
+   "sing": 400,
+   "sing_genes": 413
+  },
+  "Caproiciproducens puteiluti R1T": {
+   "genes": 4047,
+   "fams": 3821,
+   "core": 1180,
+   "acc": 1927,
+   "sing": 714,
+   "sing_genes": 733
+  }
+ }
+}

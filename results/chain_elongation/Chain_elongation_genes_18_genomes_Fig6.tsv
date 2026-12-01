@@ -1,0 +1,20 @@
+genome	kbase_ref	RASTtk_genes	gatA	gatB	gatC	gatD	tagK	kbaY	pfor	ldh	pflB	thl	hbd	crt	bcd	etfA	etfB	cat	pta	ack	ptb	buk	adh	rnfC	rnfD	rnfG	rnfE	rnfA	rnfB	echA	echE	hydA	hydB	hydC	feh	nfnA	nfnB	atpA
+Caproiciproducens galactitolivorans BS-1T	191240/112/1	2738	1	1	2	1	4	1	1	2	1	2	1	1	1	1	1	0	1	1	0	0	3	1	1	1	1	2	1	1	1	1	2	2	5	1	1	1
+Anaeromassilibacillus senegalensis mt9	191240/110/1	3054	0	0	0	1	1	1	1	3	1	1	1	1	1	1	1	0	0	1	0	0	3	1	1	1	1	1	1	0	0	0	1	1	5	1	1	2
+Ruminococcus flavefaciens ATCC 19208	191240/127/1	3096	0	0	0	0	1	0	5	1	2	0	0	2	0	0	0	0	1	1	0	0	3	1	1	1	2	2	1	0	0	1	1	0	1	1	1	2
+[Clostridium] leptum DSM 753	191240/117/1	2942	0	0	0	1	1	1	1	1	4	0	0	0	0	0	0	0	0	1	0	0	10	1	1	1	1	1	1	0	0	0	1	1	4	1	1	1
+Ethanoligenens harbinense YUAN-3	191240/114/1	2776	0	0	0	0	1	0	1	2	1	0	0	0	0	0	0	0	1	1	0	0	5	0	0	0	0	0	0	0	0	1	1	1	3	1	1	1
+bacterium MS4	191240/122/1	3513	2	2	4	1	3	0	7	1	6	3	2	2	3	1	1	5	1	1	0	0	11	1	1	1	1	1	1	1	1	1	2	2	6	3	3	3
+Butyricicoccus pullicaecorum 1.2	191240/118/1	3115	0	0	0	0	3	1	1	2	1	1	1	2	2	2	2	0	1	2	0	0	6	1	1	1	1	1	1	0	0	0	0	0	2	1	1	2
+Anaerotruncus sp. MC2020	191240/111/1	2690	0	0	0	0	1	0	5	2	2	0	0	0	0	0	0	0	1	1	0	0	2	1	1	1	2	2	1	0	0	1	1	0	2	1	1	2
+Clostridia bacterium UC5.1-1E11	191240/126/1	2734	0	0	0	0	1	0	0	1	2	1	1	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1	1	0	0	1	1	1	4	0	1	1
+Ruminococcus champanellensis 18P13	191240/125/1	2332	0	0	0	0	1	0	1	2	1	0	0	1	0	0	0	0	0	1	0	0	5	1	2	1	2	2	1	0	0	1	1	1	4	1	1	2
+Anaerotruncus sp. G3(2012)	191240/115/1	3427	0	0	0	1	1	0	1	3	0	1	1	1	2	2	2	2	0	2	0	0	5	2	2	1	2	2	1	0	0	1	1	1	4	1	1	2
+Candidatus Soleaferrea massiliensis AP7	191240/119/1	2444	0	0	0	0	1	0	1	1	2	0	0	0	0	0	0	0	0	1	0	0	7	2	2	1	1	1	1	0	0	1	1	1	4	1	1	1
+Anaerotruncus colihominis DSM 17241	191240/120/1	3626	0	0	0	0	2	1	9	2	0	1	1	1	1	1	1	0	0	2	0	0	7	2	3	1	2	2	1	0	0	1	1	1	4	1	1	2
+Ruminococcus callidus ATCC 27760	191240/124/1	2819	0	0	0	0	1	0	0	1	2	0	0	0	0	0	0	0	0	1	0	0	3	1	1	0	1	1	1	0	0	0	0	0	1	1	1	1
+Faecalispora sporosphaeroides DSM 1294	191240/121/1	2990	0	0	1	0	0	0	1	2	3	2	2	3	2	1	1	2	2	1	0	0	5	0	0	0	0	0	0	0	0	0	0	0	2	1	2	1
+[Clostridium] cellulosi	191240/116/1	1979	0	0	0	0	0	0	2	1	0	0	0	0	0	0	0	0	0	1	0	0	5	1	1	0	0	1	0	1	1	0	1	1	2	1	1	1
+Ruthenibacterium lactatiformans 668	191240/123/1	3754	0	0	0	0	1	1	0	2	3	0	0	0	1	0	0	0	0	1	0	0	5	1	2	1	2	2	1	0	0	0	1	1	3	1	2	2
+[Clostridium] methylpentosum DSM 5476	191240/113/1	2866	0	0	0	0	1	0	1	2	3	0	0	0	0	0	0	0	0	2	0	0	9	1	2	1	1	2	1	0	0	1	1	0	1	1	1	1
+# cat (acyl-CoA:acetate CoA-transferase) of C. galactitolivorans BS-1T: annotated by Prokka only (IANIJNND_00489, Acetate CoA-transferase YdiF)

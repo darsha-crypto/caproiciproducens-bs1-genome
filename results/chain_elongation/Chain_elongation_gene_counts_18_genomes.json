@@ -1,0 +1,2465 @@
+{
+"genomes": [
+"Caproiciproducens_galactitolivorans_BS-1T_this_study",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1",
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1",
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1",
+"Megasphaera_hexanoica_MH_GCF_043520715.1",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1",
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1",
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1"
+],
+"roles": [
+{
+"group": "Galactitol uptake and tagatose pathway",
+"gene": "gatA",
+"description": "Galactitol PTS, IIA",
+"regex": "PTS system, galactitol-specific IIA",
+"exclude": null
+},
+{
+"group": "Galactitol uptake and tagatose pathway",
+"gene": "gatB",
+"description": "Galactitol PTS, IIB",
+"regex": "PTS system, galactitol-specific IIB",
+"exclude": null
+},
+{
+"group": "Galactitol uptake and tagatose pathway",
+"gene": "gatC",
+"description": "Galactitol PTS, IIC",
+"regex": "PTS system, galactitol-specific IIC",
+"exclude": null
+},
+{
+"group": "Galactitol uptake and tagatose pathway",
+"gene": "gatD",
+"description": "Galactitol-1-phosphate 5-dehydrogenase",
+"regex": "Galactitol-1-phosphate 5-dehydrogenase",
+"exclude": null
+},
+{
+"group": "Galactitol uptake and tagatose pathway",
+"gene": "agaZ",
+"description": "Tagatose-6-phosphate kinase",
+"regex": "Tagatose-6-phosphate kinase",
+"exclude": null
+},
+{
+"group": "Galactitol uptake and tagatose pathway",
+"gene": "kbaY",
+"description": "Tagatose-1,6-bisphosphate aldolase",
+"regex": "Tagatose[- ]1,6-bisphosphate aldolase",
+"exclude": null
+},
+{
+"group": "Pyruvate and lactate metabolism",
+"gene": "pfor",
+"description": "Pyruvate:ferredoxin oxidoreductase",
+"regex": "^Pyruvate-flavodoxin oxidoreductase|Pyruvate:ferredoxin oxidoreductase, alpha subunit",
+"exclude": null
+},
+{
+"group": "Pyruvate and lactate metabolism",
+"gene": "pflB",
+"description": "Pyruvate formate-lyase",
+"regex": "^Pyruvate formate-lyase \\(EC",
+"exclude": null
+},
+{
+"group": "Pyruvate and lactate metabolism",
+"gene": "ldh",
+"description": "L-lactate dehydrogenase",
+"regex": "^L-lactate dehydrogenase( \\(EC 1\\.1\\.1\\.27\\))?$",
+"exclude": null
+},
+{
+"group": "Pyruvate and lactate metabolism",
+"gene": "lctP",
+"description": "L-lactate permease",
+"regex": "L-lactate permease",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "thl",
+"description": "Acetyl-CoA acetyltransferase (thiolase)",
+"regex": "Acetyl-CoA acetyltransferase|^3-ketoacyl-CoA thiolase",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "hbd",
+"description": "3-Hydroxybutyryl-CoA dehydrogenase",
+"regex": "^3-hydroxybutyryl-CoA dehydrogenase",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "crt",
+"description": "Crotonase (3-hydroxybutyryl-CoA dehydratase)",
+"regex": "^3-hydroxybutyryl-CoA dehydratase|^Enoyl-CoA hydratase \\(EC 4\\.2\\.1\\.17\\)$",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "bcd",
+"description": "Butyryl-CoA dehydrogenase",
+"regex": "^Butyryl-CoA dehydrogenase|^Electron bifurcating butyryl-CoA dehydrogenase \\(NAD\\+, ferredoxin\\)|^Acyl-CoA dehydrogenase, short-chain specific",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "etfA",
+"description": "Electron-transfer flavoprotein \u03b1",
+"regex": "Electron bifurcating butyryl-CoA dehydrogenase, electron transfer flavoprotein alpha|^Electron transfer flavoprotein, alpha subunit",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "etfB",
+"description": "Electron-transfer flavoprotein \u03b2",
+"regex": "Electron bifurcating butyryl-CoA dehydrogenase, electron transfer flavoprotein beta|^Electron transfer flavoprotein, beta subunit",
+"exclude": null
+},
+{
+"group": "Reverse \u03b2-oxidation (chain elongation)",
+"gene": "cat",
+"description": "Acyl-CoA:acetate CoA-transferase",
+"regex": "4-hydroxybutyrate coenzyme A transferase|Acyl-CoA:acetate CoA-transferase|butyryl-CoA:acetate CoA-transferase|^Coenzyme A transferase$",
+"exclude": null
+},
+{
+"group": "Acid and alcohol formation",
+"gene": "pta",
+"description": "Phosphate acetyltransferase",
+"regex": "^Phosphate acetyltransferase",
+"exclude": null
+},
+{
+"group": "Acid and alcohol formation",
+"gene": "ack",
+"description": "Acetate kinase",
+"regex": "^Acetate kinase",
+"exclude": null
+},
+{
+"group": "Acid and alcohol formation",
+"gene": "ptb",
+"description": "Phosphate butyryltransferase",
+"regex": "[Pp]hosphotransbutyrylase|[Pp]hosphate butyryltransferase",
+"exclude": null
+},
+{
+"group": "Acid and alcohol formation",
+"gene": "buk",
+"description": "Butyrate kinase",
+"regex": "[Bb]utyrate kinase",
+"exclude": null
+},
+{
+"group": "Acid and alcohol formation",
+"gene": "adhE",
+"description": "Bifunctional aldehyde-alcohol dehydrogenase",
+"regex": "Acetaldehyde dehydrogenase \\(EC 1\\.2\\.1\\.10\\) / Alcohol dehydrogenase|aldehyde-alcohol dehydrogenase",
+"exclude": null
+},
+{
+"group": "Acid and alcohol formation",
+"gene": "adh",
+"description": "Alcohol/butanol dehydrogenase",
+"regex": "^Alcohol dehydrogenase \\(EC 1\\.1\\.1\\.1\\)$|butanol dehydrogenase|^Iron-containing alcohol dehydrogenase",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "rnfA",
+"description": "Rnf complex A",
+"regex": "^Electron transport complex protein RnfA",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "rnfB",
+"description": "Rnf complex B",
+"regex": "^Electron transport complex protein RnfB",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "rnfC",
+"description": "Rnf complex C",
+"regex": "^Electron transport complex protein RnfC",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "rnfD",
+"description": "Rnf complex D",
+"regex": "^Electron transport complex protein RnfD",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "rnfE",
+"description": "Rnf complex E",
+"regex": "^Electron transport complex protein RnfE",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "rnfG",
+"description": "Rnf complex G",
+"regex": "^Electron transport complex protein RnfG",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "echA",
+"description": "Energy-converting hydrogenase A",
+"regex": "Energy-conserving hydrogenase \\(ferredoxin\\), subunit A",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "echE",
+"description": "Energy-converting hydrogenase E",
+"regex": "Energy-conserving hydrogenase \\(ferredoxin\\), subunit E",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "hydA",
+"description": "Bifurcating [FeFe]-hydrogenase \u03b1",
+"regex": "Bifurcating \\[FeFe\\] hydrogenase, alpha subunit|Electron-bifurcating \\[FeFe\\]-hydrogenase subunit A",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "hydB",
+"description": "Bifurcating [FeFe]-hydrogenase \u03b2",
+"regex": "Bifurcating \\[FeFe\\] hydrogenase, beta subunit|Electron-bifurcating \\[FeFe\\]-hydrogenase subunit B",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "hydC",
+"description": "Bifurcating [FeFe]-hydrogenase \u03b3",
+"regex": "Bifurcating \\[FeFe\\] hydrogenase, gamma subunit|Electron-bifurcating \\[FeFe\\]-hydrogenase subunit C",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "nfnA",
+"description": "Nfn transhydrogenase A",
+"regex": "NADH-dependent reduced ferredoxin:NADP\\+ oxidoreductase subunit A",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "nfnB",
+"description": "Nfn transhydrogenase B",
+"regex": "NADH-dependent reduced ferredoxin:NADP\\+ oxidoreductase subunit B",
+"exclude": null
+},
+{
+"group": "Energy conservation",
+"gene": "atpA",
+"description": "ATP synthase, catalytic subunit",
+"regex": "^ATP synthase alpha chain|^V-type ATP synthase subunit A",
+"exclude": null
+}
+],
+"counts": {
+"Caproiciproducens_galactitolivorans_BS-1T_this_study": {
+"adh": 3,
+"gatD": 1,
+"kbaY": 1,
+"gatC": 2,
+"gatB": 1,
+"gatA": 1,
+"rnfB": 1,
+"rnfA": 2,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"pflB": 1,
+"thl": 2,
+"crt": 1,
+"hbd": 1,
+"bcd": 1,
+"etfB": 1,
+"etfA": 1,
+"cat": 1,
+"nfnA": 1,
+"nfnB": 1,
+"atpA": 1,
+"ack": 1,
+"ldh": 2,
+"pfor": 1,
+"pta": 1,
+"hydA": 1,
+"hydB": 2,
+"hydC": 2,
+"echA": 1,
+"echE": 1
+},
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1": {
+"crt": 3,
+"hbd": 1,
+"ldh": 4,
+"cat": 8,
+"bcd": 5,
+"rnfB": 1,
+"rnfA": 1,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"pfor": 3,
+"adh": 4,
+"pta": 2,
+"thl": 2,
+"etfB": 2,
+"etfA": 2,
+"ack": 1,
+"atpA": 1
+},
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1": {
+"ldh": 2,
+"pfor": 1,
+"pta": 1,
+"thl": 1,
+"crt": 1,
+"hbd": 1,
+"cat": 1,
+"rnfB": 1,
+"rnfA": 1,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"nfnB": 1,
+"nfnA": 1,
+"ack": 1,
+"adh": 2,
+"atpA": 1,
+"bcd": 1,
+"etfA": 1,
+"etfB": 1,
+"pflB": 1
+},
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1": {
+"gatC": 4,
+"etfA": 5,
+"etfB": 4,
+"bcd": 5,
+"nfnA": 3,
+"nfnB": 3,
+"cat": 4,
+"thl": 3,
+"hbd": 3,
+"pfor": 3,
+"adh": 12,
+"gatD": 1,
+"echE": 1,
+"echA": 1,
+"gatB": 2,
+"pta": 1,
+"gatA": 1,
+"crt": 2,
+"atpA": 2,
+"ack": 1,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"pflB": 5,
+"hydC": 2,
+"hydB": 2,
+"hydA": 1,
+"ldh": 1
+},
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1": {
+"pfor": 1,
+"adh": 8,
+"echE": 1,
+"echA": 1,
+"pta": 1,
+"gatA": 1,
+"gatB": 1,
+"gatC": 1,
+"thl": 1,
+"crt": 1,
+"hbd": 1,
+"bcd": 2,
+"etfB": 2,
+"etfA": 2,
+"cat": 2,
+"nfnA": 1,
+"nfnB": 1,
+"atpA": 2,
+"ack": 1,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"pflB": 5,
+"hydC": 2,
+"hydB": 2,
+"hydA": 1,
+"ldh": 1
+},
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1": {
+"pfor": 1,
+"rnfA": 1,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"pta": 1,
+"thl": 1,
+"crt": 1,
+"hbd": 1,
+"bcd": 1,
+"etfB": 1,
+"etfA": 1,
+"cat": 1,
+"nfnA": 1,
+"nfnB": 1,
+"adh": 2,
+"ldh": 2,
+"atpA": 1,
+"ack": 1,
+"pflB": 2
+},
+"Megasphaera_hexanoica_MH_GCF_043520715.1": {
+"pta": 1,
+"cat": 7,
+"pfor": 9,
+"bcd": 4,
+"ldh": 3,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"ack": 1,
+"adh": 3,
+"adhE": 1,
+"etfB": 2,
+"etfA": 2,
+"hbd": 2,
+"crt": 1,
+"atpA": 1,
+"thl": 1,
+"lctP": 1
+},
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1": {
+"gatC": 3,
+"adh": 3,
+"gatD": 1,
+"ack": 1,
+"atpA": 2,
+"nfnB": 1,
+"nfnA": 1,
+"etfA": 2,
+"etfB": 2,
+"bcd": 2,
+"hbd": 1,
+"crt": 1,
+"thl": 2,
+"cat": 2,
+"ldh": 2,
+"pta": 1,
+"pfor": 1,
+"gatB": 1,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1
+},
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1": {
+"pflB": 2,
+"adhE": 2,
+"cat": 4,
+"thl": 2,
+"pta": 1,
+"adh": 3,
+"hydC": 1,
+"hydB": 1,
+"hydA": 1,
+"rnfB": 1,
+"rnfA": 1,
+"rnfE": 1,
+"rnfD": 1,
+"rnfC": 1,
+"atpA": 2,
+"crt": 1,
+"hbd": 2,
+"bcd": 1,
+"etfB": 1,
+"etfA": 1,
+"ack": 1,
+"ldh": 4,
+"pfor": 1,
+"nfnA": 1,
+"nfnB": 1
+},
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1": {
+"adh": 4,
+"echE": 1,
+"echA": 1,
+"pta": 1,
+"ldh": 2,
+"cat": 2,
+"atpA": 2,
+"pflB": 2,
+"hydC": 2,
+"hydB": 2,
+"hydA": 1,
+"etfB": 3,
+"etfA": 4,
+"nfnB": 2,
+"gatB": 1,
+"pfor": 1,
+"ack": 1,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"thl": 1,
+"crt": 1,
+"hbd": 1,
+"bcd": 1,
+"nfnA": 1
+},
+"Caproiciproducens_galactitolivorans_GCF_029266045.1": {
+"adh": 3,
+"rnfA": 2,
+"ldh": 2,
+"hydC": 2,
+"hydB": 2,
+"hydA": 1,
+"thl": 2,
+"pta": 1,
+"pfor": 1,
+"pflB": 1,
+"crt": 1,
+"hbd": 1,
+"bcd": 1,
+"etfB": 1,
+"etfA": 1,
+"cat": 1,
+"nfnA": 1,
+"nfnB": 1,
+"atpA": 1,
+"ack": 1,
+"gatD": 1,
+"kbaY": 2,
+"gatC": 2,
+"gatB": 1,
+"gatA": 1,
+"rnfB": 1,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"echE": 1,
+"echA": 1
+},
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1": {
+"pflB": 3,
+"crt": 3,
+"bcd": 1,
+"etfB": 2,
+"etfA": 2,
+"hbd": 2,
+"nfnA": 1,
+"nfnB": 1,
+"adh": 11,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"ldh": 1,
+"pta": 1,
+"ack": 1,
+"adhE": 1,
+"pfor": 3,
+"cat": 2,
+"atpA": 1,
+"thl": 3,
+"ptb": 1
+},
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1": {
+"ldh": 1,
+"bcd": 5,
+"pflB": 4,
+"hbd": 2,
+"crt": 3,
+"thl": 1,
+"etfB": 1,
+"etfA": 1,
+"gatD": 1,
+"pfor": 2,
+"adh": 7,
+"nfnA": 1,
+"nfnB": 1,
+"cat": 2,
+"atpA": 2,
+"ack": 1,
+"pta": 2,
+"rnfB": 1,
+"rnfA": 1,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 2
+},
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1": {
+"adh": 9,
+"pfor": 1,
+"echE": 1,
+"echA": 1,
+"gatB": 2,
+"gatC": 2,
+"pta": 1,
+"pflB": 6,
+"etfA": 3,
+"thl": 1,
+"crt": 1,
+"hbd": 1,
+"bcd": 2,
+"etfB": 2,
+"cat": 2,
+"nfnA": 1,
+"nfnB": 1,
+"atpA": 2,
+"ack": 1,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"hydC": 2,
+"hydB": 2,
+"hydA": 1,
+"ldh": 1
+},
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1": {
+"pta": 1,
+"etfA": 6,
+"crt": 6,
+"thl": 3,
+"adh": 6,
+"gatD": 1,
+"bcd": 11,
+"cat": 3,
+"hbd": 3,
+"lctP": 1,
+"etfB": 5,
+"atpA": 2,
+"ack": 1,
+"nfnB": 2,
+"nfnA": 2,
+"pflB": 1,
+"pfor": 3,
+"agaZ": 1,
+"kbaY": 1,
+"rnfB": 1,
+"rnfA": 1,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"ldh": 1
+},
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1": {
+"pfor": 1,
+"adh": 2,
+"ldh": 3,
+"echA": 1,
+"echE": 1,
+"pta": 1,
+"atpA": 1,
+"ack": 1,
+"nfnB": 1,
+"nfnA": 1,
+"etfA": 1,
+"etfB": 1,
+"bcd": 1,
+"hbd": 1,
+"crt": 1,
+"thl": 1,
+"cat": 1,
+"hydA": 1,
+"hydB": 1,
+"hydC": 1,
+"pflB": 1,
+"gatD": 1,
+"kbaY": 1
+},
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1": {
+"adh": 3,
+"rnfB": 1,
+"rnfA": 2,
+"rnfE": 1,
+"rnfG": 1,
+"rnfD": 1,
+"rnfC": 1,
+"echE": 1,
+"echA": 1,
+"pfor": 2,
+"cat": 2,
+"hydA": 1,
+"hydB": 2,
+"hydC": 2,
+"ldh": 2,
+"gatC": 1,
+"agaZ": 1,
+"kbaY": 1,
+"pflB": 2,
+"atpA": 2,
+"thl": 2,
+"crt": 1,
+"hbd": 1,
+"bcd": 1,
+"etfB": 1,
+"etfA": 1,
+"nfnA": 1,
+"nfnB": 1,
+"ack": 1
+},
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1": {
+"cat": 2,
+"etfB": 1,
+"etfA": 1,
+"bcd": 1,
+"atpA": 1,
+"adh": 2,
+"ack": 1,
+"nfnA": 1,
+"nfnB": 1,
+"rnfC": 1,
+"rnfD": 1,
+"rnfG": 1,
+"rnfE": 1,
+"rnfA": 1,
+"rnfB": 1,
+"hbd": 1,
+"crt": 1,
+"thl": 1,
+"pta": 1,
+"pfor": 1,
+"ldh": 2,
+"pflB": 1
+}
+},
+"features": {
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|adh": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.121:CP041369.1:109053",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1169:CP041369.1:1125454",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1485:CP041369.1:1411316"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|gatD": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.214:CP041369.1:190851"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|kbaY": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.215:CP041369.1:191724"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|gatC": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.218:CP041369.1:195159",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1340:CP041369.1:1272769"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|gatB": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.219:CP041369.1:195494"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|gatA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.220:CP041369.1:195946"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|rnfB": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.235:CP041369.1:208759"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|rnfA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.236:CP041369.1:209380",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1861:CP041369.1:1779185"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|rnfE": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.237:CP041369.1:210066"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|rnfG": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.238:CP041369.1:210622"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|rnfD": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.239:CP041369.1:211568"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|rnfC": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.240:CP041369.1:212887"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|pflB": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.496:CP041369.1:454842"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|thl": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.502:CP041369.1:463694",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1788:CP041369.1:1711602"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|crt": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.503:CP041369.1:464916"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|hbd": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.504:CP041369.1:465722"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|bcd": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.505:CP041369.1:466598"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|etfB": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.506:CP041369.1:467768"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|etfA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.507:CP041369.1:468551"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|cat": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.509:CP041369.1:473463"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|nfnA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.551:CP041369.1:510556"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|nfnB": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.552:CP041369.1:511397"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|atpA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.794:CP041369.1:752324"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|ack": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.797:CP041369.1:757664"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|ldh": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1138:CP041369.1:1089909",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1836:CP041369.1:1757179"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|pfor": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1627:CP041369.1:1566664"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|pta": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1784:CP041369.1:1710129"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|hydA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1818:CP041369.1:1738273"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|hydB": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1819:CP041369.1:1740152",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.2474:CP041369.1:2361957"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|hydC": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1820:CP041369.1:1740630",
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.2473:CP041369.1:2361572"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|echA": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1965:CP041369.1:1884809"
+],
+"Caproiciproducens_galactitolivorans_BS-1T_this_study|echE": [
+"Caproiciproducens_galactitolivorans_BS-1T_GCA_008807115.1.CDS.1969:CP041369.1:1888431"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|crt": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.57:NZ_CP027570.1:64028",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.288:NZ_CP027570.1:311208",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.730:NZ_CP027570.1:803851"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|hbd": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.58:NZ_CP027570.1:65075"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|ldh": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.164:NZ_CP027570.1:181008",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.219:NZ_CP027570.1:225575",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.279:NZ_CP027570.1:297478",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.615:NZ_CP027570.1:667241"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|cat": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.287:NZ_CP027570.1:310385",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.603:NZ_CP027570.1:656520",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.679:NZ_CP027570.1:746976",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.694:NZ_CP027570.1:764698",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.732:NZ_CP027570.1:807529",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1022:NZ_CP027570.1:1128721",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1424:NZ_CP027570.1:1526614",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.2175:NZ_CP027570.1:2338159"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|bcd": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.318:NZ_CP027570.1:349214",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.729:NZ_CP027570.1:802945",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1027:NZ_CP027570.1:1134649",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1475:NZ_CP027570.1:1572518",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1658:NZ_CP027570.1:1776363"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|rnfB": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.404:NZ_CP027570.1:434715"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|rnfA": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.405:NZ_CP027570.1:435311"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|rnfE": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.406:NZ_CP027570.1:435934"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|rnfG": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.407:NZ_CP027570.1:436488"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|rnfD": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.408:NZ_CP027570.1:437524"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|rnfC": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.409:NZ_CP027570.1:438897"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|pfor": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.516:NZ_CP027570.1:561416",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1281:NZ_CP027570.1:1410519",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1744:NZ_CP027570.1:1874958"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|adh": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.597:NZ_CP027570.1:650728",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.674:NZ_CP027570.1:732086",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1525:NZ_CP027570.1:1626713",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1605:NZ_CP027570.1:1712232"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|pta": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.947:NZ_CP027570.1:1051505",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1181:NZ_CP027570.1:1292756"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|thl": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1320:NZ_CP027570.1:1445133",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1321:NZ_CP027570.1:1446529"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|etfB": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1659:NZ_CP027570.1:1777588",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1804:NZ_CP027570.1:1944340"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|etfA": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1660:NZ_CP027570.1:1778421",
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1805:NZ_CP027570.1:1945136"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|ack": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1740:NZ_CP027570.1:1871084"
+],
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1|atpA": [
+"Megasphaera_elsdenii_DSM_20460_ATCC_25940_GCF_003010495.1.CDS.1890:NZ_CP027570.1:2036297"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|ldh": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.263:NZ_CP046051.1:256244",
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.2035:NZ_CP046051.1:1919720"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|pfor": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.296:NZ_CP046051.1:293717"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|pta": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.596:NZ_CP046051.1:551024"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|thl": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.930:NZ_CP046051.1:862458"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|crt": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.931:NZ_CP046051.1:863682"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|hbd": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.932:NZ_CP046051.1:864507"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|cat": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.935:NZ_CP046051.1:867474"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|rnfB": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.956:NZ_CP046051.1:888792"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|rnfA": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.957:NZ_CP046051.1:889416"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|rnfE": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.958:NZ_CP046051.1:890216"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|rnfG": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.959:NZ_CP046051.1:890794"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|rnfD": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.960:NZ_CP046051.1:891738"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|rnfC": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.961:NZ_CP046051.1:893078"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|nfnB": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1216:NZ_CP046051.1:1148726"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|nfnA": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1217:NZ_CP046051.1:1149567"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|ack": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1481:NZ_CP046051.1:1384914"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|adh": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1602:NZ_CP046051.1:1506291",
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1712:NZ_CP046051.1:1609690"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|atpA": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1876:NZ_CP046051.1:1759162"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|bcd": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1886:NZ_CP046051.1:1766668"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|etfA": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1887:NZ_CP046051.1:1767700"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|etfB": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.1888:NZ_CP046051.1:1768516"
+],
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1|pflB": [
+"Caproicibacterium_lactatifermentans_LBM19010_GCF_013315815.1.CDS.2046:NZ_CP046051.1:1932655"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|gatC": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.58:NZ_CP194790.1:55735",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.910:NZ_CP194790.1:899305",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.945:NZ_CP194790.1:949430",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1080:NZ_CP194790.1:1092958"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|etfA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.221:NZ_CP194790.1:213422",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1709:NZ_CP194790.1:1688306",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2003:NZ_CP194790.1:1970282",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2969:NZ_CP194790.1:2918317",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3458:NZ_CP194790.1:3394657"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|etfB": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.222:NZ_CP194790.1:214242",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2002:NZ_CP194790.1:1969481",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2968:NZ_CP194790.1:2917494",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3457:NZ_CP194790.1:3393836"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|bcd": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.226:NZ_CP194790.1:216928",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.234:NZ_CP194790.1:224765",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2001:NZ_CP194790.1:1968312",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2970:NZ_CP194790.1:2919353",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3453:NZ_CP194790.1:3388829"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|nfnA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.227:NZ_CP194790.1:218189",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2045:NZ_CP194790.1:2010310",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2976:NZ_CP194790.1:2928280"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|nfnB": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.228:NZ_CP194790.1:219033",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2046:NZ_CP194790.1:2011151",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2975:NZ_CP194790.1:2927439"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|cat": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.235:NZ_CP194790.1:225978",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2004:NZ_CP194790.1:1973002",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2287:NZ_CP194790.1:2236516",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3300:NZ_CP194790.1:3226219"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|thl": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.236:NZ_CP194790.1:227304",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1998:NZ_CP194790.1:1965387",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3299:NZ_CP194790.1:3224785"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|hbd": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.237:NZ_CP194790.1:228501",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.245:NZ_CP194790.1:236977",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2000:NZ_CP194790.1:1967429"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|pfor": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.500:NZ_CP194790.1:469714",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.838:NZ_CP194790.1:824322",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3466:NZ_CP194790.1:3401220"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|adh": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.737:NZ_CP194790.1:718448",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.806:NZ_CP194790.1:789530",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.972:NZ_CP194790.1:979720",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.978:NZ_CP194790.1:988117",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1084:NZ_CP194790.1:1097343",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1094:NZ_CP194790.1:1107595",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1603:NZ_CP194790.1:1591457",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2934:NZ_CP194790.1:2881904",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2983:NZ_CP194790.1:2935974",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3069:NZ_CP194790.1:3012680",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3413:NZ_CP194790.1:3341897",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3668:NZ_CP194790.1:3586428"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|gatD": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.849:NZ_CP194790.1:839062"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|echE": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.861:NZ_CP194790.1:852612"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|echA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.865:NZ_CP194790.1:856211"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|gatB": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.944:NZ_CP194790.1:949007",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1079:NZ_CP194790.1:1092589"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|pta": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1060:NZ_CP194790.1:1077178"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|gatA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1078:NZ_CP194790.1:1092078"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|crt": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.1999:NZ_CP194790.1:1966616",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3451:NZ_CP194790.1:3386758"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|atpA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2391:NZ_CP194790.1:2333704",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3218:NZ_CP194790.1:3152028"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|ack": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2394:NZ_CP194790.1:2338868"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|rnfC": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2523:NZ_CP194790.1:2482683"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|rnfD": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2524:NZ_CP194790.1:2484023"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|rnfG": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2525:NZ_CP194790.1:2484966"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|rnfE": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2526:NZ_CP194790.1:2485522"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|rnfA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2527:NZ_CP194790.1:2486208"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|rnfB": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2528:NZ_CP194790.1:2486828"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|pflB": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2737:NZ_CP194790.1:2685422",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.2905:NZ_CP194790.1:2852423",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3077:NZ_CP194790.1:3020913",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3331:NZ_CP194790.1:3259234",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3476:NZ_CP194790.1:3411641"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|hydC": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3018:NZ_CP194790.1:2969199",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3561:NZ_CP194790.1:3505194"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|hydB": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3019:NZ_CP194790.1:2969677",
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3560:NZ_CP194790.1:3504809"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|hydA": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3020:NZ_CP194790.1:2971556"
+],
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1|ldh": [
+"Caproiciproducens_puteiluti_R1_GCF_052442865.1.CDS.3973:NZ_CP194790.1:3873637"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|pfor": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.368:NZ_CP195750.1:346364"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|adh": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.594:NZ_CP195750.1:580168",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.648:NZ_CP195750.1:628746",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.694:NZ_CP195750.1:673729",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.710:NZ_CP195750.1:691206",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.818:NZ_CP195750.1:804426",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2402:NZ_CP195750.1:2343979",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2507:NZ_CP195750.1:2439472",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.3016:NZ_CP195750.1:2899950"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|echE": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.665:NZ_CP195750.1:646497"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|echA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.669:NZ_CP195750.1:650097"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|pta": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.794:NZ_CP195750.1:784140"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|gatA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.812:NZ_CP195750.1:799161"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|gatB": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.813:NZ_CP195750.1:799672"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|gatC": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.814:NZ_CP195750.1:800040"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|thl": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1628:NZ_CP195750.1:1562209"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|crt": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1629:NZ_CP195750.1:1563435"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|hbd": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1630:NZ_CP195750.1:1564242"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|bcd": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1631:NZ_CP195750.1:1565125",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2438:NZ_CP195750.1:2378953"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|etfB": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1632:NZ_CP195750.1:1566294",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2436:NZ_CP195750.1:2377093"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|etfA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1633:NZ_CP195750.1:1567095",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2437:NZ_CP195750.1:2377917"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|cat": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1634:NZ_CP195750.1:1569825",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1834:NZ_CP195750.1:1770707"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|nfnA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1675:NZ_CP195750.1:1607130"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|nfnB": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1676:NZ_CP195750.1:1607971"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|atpA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1936:NZ_CP195750.1:1866829",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2555:NZ_CP195750.1:2480407"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|ack": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.1943:NZ_CP195750.1:1877872"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|rnfC": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2068:NZ_CP195750.1:2011192"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|rnfD": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2069:NZ_CP195750.1:2012532"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|rnfG": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2070:NZ_CP195750.1:2013475"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|rnfE": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2071:NZ_CP195750.1:2014031"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|rnfA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2072:NZ_CP195750.1:2014717"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|rnfB": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2073:NZ_CP195750.1:2015337"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|pflB": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2222:NZ_CP195750.1:2163513",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2515:NZ_CP195750.1:2447941",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2576:NZ_CP195750.1:2494936",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2579:NZ_CP195750.1:2501544",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2672:NZ_CP195750.1:2590561"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|hydC": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2469:NZ_CP195750.1:2406980",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2911:NZ_CP195750.1:2818735"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|hydB": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2470:NZ_CP195750.1:2407458",
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2910:NZ_CP195750.1:2818350"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|hydA": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.2471:NZ_CP195750.1:2409337"
+],
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1|ldh": [
+"Caproiciproducens_lactatisolvens_R2_GCF_052443335.1.CDS.3258:NZ_CP195750.1:3127514"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|pfor": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.182:NZ_CP060696.1:190982"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|rnfA": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.768:NZ_CP060696.1:783068"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|rnfE": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.769:NZ_CP060696.1:783844"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|rnfG": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.770:NZ_CP060696.1:784417"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|rnfD": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.771:NZ_CP060696.1:785364"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|rnfC": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.772:NZ_CP060696.1:786704"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|pta": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1166:NZ_CP060696.1:1122176"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|thl": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1313:NZ_CP060696.1:1268784"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|crt": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1314:NZ_CP060696.1:1270003"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|hbd": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1315:NZ_CP060696.1:1270827"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|bcd": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1316:NZ_CP060696.1:1271703"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|etfB": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1317:NZ_CP060696.1:1272864"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|etfA": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1318:NZ_CP060696.1:1273665"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|cat": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1320:NZ_CP060696.1:1276568"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|nfnA": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1411:NZ_CP060696.1:1362137"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|nfnB": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1412:NZ_CP060696.1:1362978"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|adh": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1807:NZ_CP060696.1:1749709",
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.2092:NZ_CP060696.1:2016354"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|ldh": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1945:NZ_CP060696.1:1868457",
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.2638:NZ_CP060696.1:2539592"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|atpA": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1984:NZ_CP060696.1:1907793"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|ack": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.1990:NZ_CP060696.1:1915008"
+],
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1|pflB": [
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.2327:NZ_CP060696.1:2245267",
+"Caproicibacterium_amylolyticum_LBM18003_GCF_014467055.1.CDS.3048:NZ_CP060696.1:2917587"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|pta": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.107:NZ_CP171361.1:99583"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|cat": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.207:NZ_CP171361.1:217194",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.208:NZ_CP171361.1:218680",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.392:NZ_CP171361.1:394769",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.435:NZ_CP171361.1:441967",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.628:NZ_CP171361.1:656130",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1650:NZ_CP171361.1:1629925",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2608:NZ_CP171361.1:2627855"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|pfor": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.289:NZ_CP171361.1:304014",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.444:NZ_CP171361.1:452594",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.551:NZ_CP171361.1:578965",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.590:NZ_CP171361.1:618812",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.925:NZ_CP171361.1:948581",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1099:NZ_CP171361.1:1111556",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1121:NZ_CP171361.1:1136940",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2235:NZ_CP171361.1:2205346",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2805:NZ_CP171361.1:2824659"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|bcd": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.481:NZ_CP171361.1:499975",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1154:NZ_CP171361.1:1173114",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1318:NZ_CP171361.1:1310865",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1339:NZ_CP171361.1:1335256"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|ldh": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.758:NZ_CP171361.1:785118",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1128:NZ_CP171361.1:1145539",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2280:NZ_CP171361.1:2251169"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|rnfC": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.800:NZ_CP171361.1:832344"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|rnfD": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.801:NZ_CP171361.1:833717"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|rnfG": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.802:NZ_CP171361.1:834756"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|rnfE": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.803:NZ_CP171361.1:835307"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|rnfA": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.804:NZ_CP171361.1:835930"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|rnfB": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.805:NZ_CP171361.1:836531"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|ack": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.998:NZ_CP171361.1:1022186"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|adh": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1027:NZ_CP171361.1:1050538",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1619:NZ_CP171361.1:1598663",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2210:NZ_CP171361.1:2165384"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|adhE": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1317:NZ_CP171361.1:1309275"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|etfB": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1340:NZ_CP171361.1:1336478",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1641:NZ_CP171361.1:1619465"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|etfA": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1341:NZ_CP171361.1:1337315",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1642:NZ_CP171361.1:1620265"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|hbd": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1365:NZ_CP171361.1:1359054",
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2772:NZ_CP171361.1:2786607"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|crt": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1366:NZ_CP171361.1:1359957"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|atpA": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.1591:NZ_CP171361.1:1561991"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|thl": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2007:NZ_CP171361.1:1977232"
+],
+"Megasphaera_hexanoica_MH_GCF_043520715.1|lctP": [
+"Megasphaera_hexanoica_MH_GCF_043520715.1.CDS.2707:NZ_CP171361.1:2723201"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|gatC": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.26:NZ_CP060286.1:24232",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.137:NZ_CP060286.1:124596",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.3583:NZ_CP060286.1:3232607"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|adh": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.61:NZ_CP060286.1:53835",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.1715:NZ_CP060286.1:1594108",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.2221:NZ_CP060286.1:2058276"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|gatD": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.132:NZ_CP060286.1:121288"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|ack": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.434:NZ_CP060286.1:394531"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|atpA": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.437:NZ_CP060286.1:399821",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.1973:NZ_CP060286.1:1818057"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|nfnB": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.729:NZ_CP060286.1:680276"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|nfnA": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.730:NZ_CP060286.1:681117"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|etfA": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.805:NZ_CP060286.1:750755",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4237:NZ_CP060286.1:3823947"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|etfB": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.806:NZ_CP060286.1:751538",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4238:NZ_CP060286.1:3824770"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|bcd": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.807:NZ_CP060286.1:752705",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4236:NZ_CP060286.1:3822907"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|hbd": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.808:NZ_CP060286.1:753581"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|crt": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.809:NZ_CP060286.1:754394"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|thl": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.810:NZ_CP060286.1:755623",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4139:NZ_CP060286.1:3737534"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|cat": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.980:NZ_CP060286.1:908590",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.1562:NZ_CP060286.1:1442102"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|ldh": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.1932:NZ_CP060286.1:1777658",
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.2953:NZ_CP060286.1:2665932"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|pta": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.2624:NZ_CP060286.1:2380905"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|pfor": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.2884:NZ_CP060286.1:2602460"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|gatB": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.3582:NZ_CP060286.1:3232216"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|rnfC": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4173:NZ_CP060286.1:3768160"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|rnfD": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4174:NZ_CP060286.1:3769500"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|rnfG": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4175:NZ_CP060286.1:3770440"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|rnfE": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4176:NZ_CP060286.1:3771005"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|rnfA": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4177:NZ_CP060286.1:3771709"
+],
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1|rnfB": [
+"Caproicibacter_fermentans_7D4C2_GCF_014303955.1.CDS.4178:NZ_CP060286.1:3772335"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|pflB": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.198:NZ_FNBF01000015.1:40170",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1141:NZ_FNBF01000007.1:34680"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|adhE": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.279:NZ_FNBF01000008.1:76071",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.280:NZ_FNBF01000008.1:78887"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|cat": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.339:NZ_FNBF01000032.1:6259",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.822:NZ_FNBF01000013.1:36256",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.977:NZ_FNBF01000003.1:2254",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1496:NZ_FNBF01000001.1:153699"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|thl": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.340:NZ_FNBF01000032.1:7882",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.825:NZ_FNBF01000013.1:39638"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|pta": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.491:NZ_FNBF01000004.1:14317"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|adh": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.533:NZ_FNBF01000004.1:64520",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.776:NZ_FNBF01000044.1:2868",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1118:NZ_FNBF01000007.1:8148"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|hydC": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.597:NZ_FNBF01000031.1:8907"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|hydB": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.598:NZ_FNBF01000031.1:9386"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|hydA": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.599:NZ_FNBF01000031.1:11286"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|rnfB": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.737:NZ_FNBF01000006.1:70190"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|rnfA": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.738:NZ_FNBF01000006.1:70791"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|rnfE": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.739:NZ_FNBF01000006.1:71475"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|rnfD": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.741:NZ_FNBF01000006.1:73039"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|rnfC": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.742:NZ_FNBF01000006.1:74355"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|atpA": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.811:NZ_FNBF01000013.1:25669",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1572:NZ_FNBF01000002.1:43059"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|crt": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.819:NZ_FNBF01000013.1:33625"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|hbd": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.820:NZ_FNBF01000013.1:34238",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1070:NZ_FNBF01000003.1:96130"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|bcd": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.821:NZ_FNBF01000013.1:35101"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|etfB": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.823:NZ_FNBF01000013.1:37584"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|etfA": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.824:NZ_FNBF01000013.1:38406"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|ack": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.909:NZ_FNBF01000005.1:80912"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|ldh": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1440:NZ_FNBF01000001.1:89154",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1561:NZ_FNBF01000002.1:32637",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1888:NZ_FNBF01000029.1:11589",
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.2033:NZ_FNBF01000023.1:27722"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|pfor": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1557:NZ_FNBF01000002.1:21624"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|nfnA": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1558:NZ_FNBF01000002.1:25369"
+],
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1|nfnB": [
+"Eubacterium_pyruvativorans_i6_GCF_900102225.1.CDS.1559:NZ_FNBF01000002.1:26216"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|adh": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.141:NZ_JAGFNZ010000001.1:134723",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.884:NZ_JAGFNZ010000001.1:892941",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1117:NZ_JAGFNZ010000002.1:197526",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1181:NZ_JAGFNZ010000002.1:258562"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|echE": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.212:NZ_JAGFNZ010000001.1:217263"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|echA": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.216:NZ_JAGFNZ010000001.1:220862"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|pta": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.306:NZ_JAGFNZ010000001.1:315126"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|ldh": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.618:NZ_JAGFNZ010000001.1:623400",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1784:NZ_JAGFNZ010000002.1:848588"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|cat": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.948:NZ_JAGFNZ010000002.1:28748",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2957:NZ_JAGFNZ010000007.1:38951"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|atpA": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.991:NZ_JAGFNZ010000002.1:70408",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2513:NZ_JAGFNZ010000005.1:45679"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|pflB": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1090:NZ_JAGFNZ010000002.1:168995",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1189:NZ_JAGFNZ010000002.1:266819"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|hydC": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1146:NZ_JAGFNZ010000002.1:224684",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1456:NZ_JAGFNZ010000002.1:548632"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|hydB": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1147:NZ_JAGFNZ010000002.1:225162",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1455:NZ_JAGFNZ010000002.1:548247"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|hydA": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1148:NZ_JAGFNZ010000002.1:227040"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|etfB": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1241:NZ_JAGFNZ010000002.1:310999",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2288:NZ_JAGFNZ010000004.1:109990",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2954:NZ_JAGFNZ010000007.1:35379"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|etfA": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1242:NZ_JAGFNZ010000002.1:311804",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2286:NZ_JAGFNZ010000004.1:107524",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2289:NZ_JAGFNZ010000004.1:110774",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2955:NZ_JAGFNZ010000007.1:36180"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|nfnB": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1315:NZ_JAGFNZ010000002.1:397063",
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2999:NZ_JAGFNZ010000007.1:77067"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|gatB": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.1595:NZ_JAGFNZ010000002.1:669669"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|pfor": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2035:NZ_JAGFNZ010000003.1:204212"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|ack": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2510:NZ_JAGFNZ010000005.1:40427"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|rnfC": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2793:NZ_JAGFNZ010000006.1:43483"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|rnfD": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2794:NZ_JAGFNZ010000006.1:44823"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|rnfG": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2795:NZ_JAGFNZ010000006.1:45766"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|rnfE": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2796:NZ_JAGFNZ010000006.1:46322"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|rnfA": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2797:NZ_JAGFNZ010000006.1:47008"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|rnfB": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2798:NZ_JAGFNZ010000006.1:47628"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|thl": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2950:NZ_JAGFNZ010000007.1:31299"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|crt": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2951:NZ_JAGFNZ010000007.1:32523"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|hbd": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2952:NZ_JAGFNZ010000007.1:33334"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|bcd": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2953:NZ_JAGFNZ010000007.1:34210"
+],
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1|nfnA": [
+"Caproiciproducens_faecalis_AGMB10547_GCF_019448085.1.CDS.2998:NZ_JAGFNZ010000007.1:76226"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|adh": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.498:NZ_JAJUFJ010000003.1:166766",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.652:NZ_JAJUFJ010000016.1:1341",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1808:NZ_JAJUFJ010000009.1:11071"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|rnfA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.533:NZ_JAJUFJ010000011.1:10335",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1580:NZ_JAJUFJ010000013.1:45891"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|ldh": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.558:NZ_JAJUFJ010000011.1:32340",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1507:NZ_JAJUFJ010000010.1:81888"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|hydC": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.575:NZ_JAJUFJ010000011.1:48891",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.2198:NZ_JAJUFJ010000002.1:72793"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|hydB": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.576:NZ_JAJUFJ010000011.1:49369",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.2197:NZ_JAJUFJ010000002.1:72408"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|hydA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.577:NZ_JAJUFJ010000011.1:51248"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|thl": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.607:NZ_JAJUFJ010000011.1:77921",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1030:NZ_JAJUFJ010000001.1:118555"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|pta": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.611:NZ_JAJUFJ010000011.1:79394"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|pfor": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.865:NZ_JAJUFJ010000014.1:43757"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|pflB": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1024:NZ_JAJUFJ010000001.1:109496"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|crt": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1031:NZ_JAJUFJ010000001.1:119777"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|hbd": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1032:NZ_JAJUFJ010000001.1:120583"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|bcd": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1033:NZ_JAJUFJ010000001.1:121459"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|etfB": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1034:NZ_JAJUFJ010000001.1:122629"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|etfA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1035:NZ_JAJUFJ010000001.1:123430"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|cat": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1036:NZ_JAJUFJ010000001.1:126963"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|nfnA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1078:NZ_JAJUFJ010000001.1:164056"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|nfnB": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1079:NZ_JAJUFJ010000001.1:164897"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|atpA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1304:NZ_JAJUFJ010000001.1:384707"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|ack": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1307:NZ_JAJUFJ010000001.1:390047"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|gatD": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1559:NZ_JAJUFJ010000013.1:28705"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|kbaY": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1560:NZ_JAJUFJ010000013.1:29578",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1737:NZ_JAJUFJ010000005.1:72234"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|gatC": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1563:NZ_JAJUFJ010000013.1:33013",
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1899:NZ_JAJUFJ010000009.1:104934"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|gatB": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1564:NZ_JAJUFJ010000013.1:33348"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|gatA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1565:NZ_JAJUFJ010000013.1:33800"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|rnfB": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1579:NZ_JAJUFJ010000013.1:45270"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|rnfE": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1581:NZ_JAJUFJ010000013.1:46577"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|rnfG": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1582:NZ_JAJUFJ010000013.1:47133"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|rnfD": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1583:NZ_JAJUFJ010000013.1:48079"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|rnfC": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1584:NZ_JAJUFJ010000013.1:49398"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|echE": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1959:NZ_JAJUFJ010000007.1:43451"
+],
+"Caproiciproducens_galactitolivorans_GCF_029266045.1|echA": [
+"Caproiciproducens_galactitolivorans_GCF_029266045.1.CDS.1963:NZ_JAJUFJ010000007.1:47073"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|pflB": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.310:NC_009706.1:293477",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1136:NC_009706.1:1156043",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3142:NC_009706.1:3051048"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|crt": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.451:NC_009706.1:433076",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.2634:NC_009706.1:2603684",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3164:NC_009706.1:3072195"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|bcd": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.452:NC_009706.1:434124"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|etfB": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.453:NC_009706.1:435280",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3659:NC_009706.1:3565833"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|etfA": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.454:NC_009706.1:436079",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3658:NC_009706.1:3564937"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|hbd": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.455:NC_009706.1:437268",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.2919:NC_009706.1:2869690"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|nfnA": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.456:NC_009706.1:438364"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|nfnB": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.457:NC_009706.1:439257"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|adh": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.549:NC_009706.1:520971",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.752:NC_009706.1:728400",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1095:NC_009706.1:1093412",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1097:NC_009706.1:1095999",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1103:NC_009706.1:1102833",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1106:NC_009706.1:1107524",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.2499:NC_009706.1:2480868",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3104:NC_009706.1:3020567",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3116:NC_009706.1:3029010",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3140:NC_009706.1:3047475",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3575:NC_009706.1:3473967"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|rnfC": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1296:NC_009706.1:1301942"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|rnfD": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1297:NC_009706.1:1303320"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|rnfG": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1298:NC_009706.1:1304401"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|rnfE": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1299:NC_009706.1:1304952"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|rnfA": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1300:NC_009706.1:1305593"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|rnfB": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1301:NC_009706.1:1306190"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|ldh": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1414:NC_009706.1:1418879"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|pta": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1423:NC_009706.1:1428554"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|ack": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1424:NC_009706.1:1430453"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|adhE": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.1655:NC_009706.1:1688323"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|pfor": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.2219:NC_009706.1:2174072",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3137:NC_009706.1:3044907",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3484:NC_009706.1:3389694"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|cat": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3160:NC_009706.1:3067962",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3746:NC_009706.1:3647384"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|atpA": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3837:NC_009706.1:3731635"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|thl": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3844:NC_009706.1:3735705",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3846:NC_009706.1:3737761",
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3847:NC_009706.1:3739733"
+],
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1|ptb": [
+"Clostridium_kluyveri_DSM_555_DSM_555_GCF_000016505.1.CDS.3958:NC_009706.1:3859047"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|ldh": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.157:NZ_CP194340.1:133061"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|bcd": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.243:NZ_CP194340.1:197938",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.414:NZ_CP194340.1:358052",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.716:NZ_CP194340.1:639080",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.759:NZ_CP194340.1:675678",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1502:NZ_CP194340.1:1342432"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|pflB": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.256:NZ_CP194340.1:212085",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.647:NZ_CP194340.1:572788",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.651:NZ_CP194340.1:577291",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.682:NZ_CP194340.1:602452"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|hbd": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.390:NZ_CP194340.1:336741",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1630:NZ_CP194340.1:1463994"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|crt": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.391:NZ_CP194340.1:337594",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.947:NZ_CP194340.1:839405",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1535:NZ_CP194340.1:1379598"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|thl": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.392:NZ_CP194340.1:338808"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|etfB": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.435:NZ_CP194340.1:378168"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|etfA": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.436:NZ_CP194340.1:378984"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|gatD": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.527:NZ_CP194340.1:460660"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|pfor": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.633:NZ_CP194340.1:554051",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1780:NZ_CP194340.1:1608347"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|adh": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.637:NZ_CP194340.1:561226",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.783:NZ_CP194340.1:696241",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1020:NZ_CP194340.1:906798",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1153:NZ_CP194340.1:1020262",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1242:NZ_CP194340.1:1109588",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1547:NZ_CP194340.1:1389149",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2489:NZ_CP194340.1:2299977"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|nfnA": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.820:NZ_CP194340.1:729947"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|nfnB": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.821:NZ_CP194340.1:730834"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|cat": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.991:NZ_CP194340.1:881321",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1542:NZ_CP194340.1:1384628"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|atpA": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1427:NZ_CP194340.1:1269154",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2075:NZ_CP194340.1:1908793"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|ack": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1704:NZ_CP194340.1:1539791"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|pta": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1799:NZ_CP194340.1:1626527",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.1806:NZ_CP194340.1:1632594"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|rnfB": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2101:NZ_CP194340.1:1931960"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|rnfA": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2102:NZ_CP194340.1:1932557"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|rnfE": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2103:NZ_CP194340.1:1933198"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|rnfG": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2104:NZ_CP194340.1:1933833"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|rnfD": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2105:NZ_CP194340.1:1934809"
+],
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1|rnfC": [
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2106:NZ_CP194340.1:1936034",
+"Pseudoramibacter_alactolyticus_DSM_3980_GCF_050908235.1.CDS.2107:NZ_CP194340.1:1936235"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|adh": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.209:NZ_CP142860.1:200379",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.586:NZ_CP142860.1:574382",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.686:NZ_CP142860.1:651224",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.733:NZ_CP142860.1:696111",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.748:NZ_CP142860.1:713589",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.873:NZ_CP142860.1:837778",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1179:NZ_CP142860.1:1120499",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2693:NZ_CP142860.1:2567350",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2808:NZ_CP142860.1:2677734"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|pfor": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.279:NZ_CP142860.1:269099"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|echE": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.704:NZ_CP142860.1:668875"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|echA": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.708:NZ_CP142860.1:672475"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|gatB": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.772:NZ_CP142860.1:742120",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.868:NZ_CP142860.1:833024"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|gatC": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.773:NZ_CP142860.1:742546",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.869:NZ_CP142860.1:833392"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|pta": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.849:NZ_CP142860.1:817485"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|pflB": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1197:NZ_CP142860.1:1137571",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2485:NZ_CP142860.1:2372285",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2816:NZ_CP142860.1:2686237",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2879:NZ_CP142860.1:2737465",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2882:NZ_CP142860.1:2744075",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2979:NZ_CP142860.1:2834818"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|etfA": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1549:NZ_CP142860.1:1468746",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1829:NZ_CP142860.1:1727869",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2726:NZ_CP142860.1:2600138"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|thl": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1824:NZ_CP142860.1:1722979"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|crt": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1825:NZ_CP142860.1:1724202"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|hbd": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1826:NZ_CP142860.1:1725016"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|bcd": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1827:NZ_CP142860.1:1725899",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2727:NZ_CP142860.1:2601174"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|etfB": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1828:NZ_CP142860.1:1727068",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2725:NZ_CP142860.1:2599314"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|cat": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1830:NZ_CP142860.1:1730599",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2034:NZ_CP142860.1:1933447"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|nfnA": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1871:NZ_CP142860.1:1767912"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|nfnB": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.1872:NZ_CP142860.1:1768753"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|atpA": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2176:NZ_CP142860.1:2061418",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2859:NZ_CP142860.1:2723084"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|ack": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2185:NZ_CP142860.1:2072460"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|rnfC": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2310:NZ_CP142860.1:2205015"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|rnfD": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2311:NZ_CP142860.1:2206355"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|rnfG": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2312:NZ_CP142860.1:2207298"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|rnfE": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2313:NZ_CP142860.1:2207854"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|rnfA": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2314:NZ_CP142860.1:2208540"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|rnfB": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2315:NZ_CP142860.1:2209160"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|hydC": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2760:NZ_CP142860.1:2634571",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.3226:NZ_CP142860.1:3067384"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|hydB": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2761:NZ_CP142860.1:2635049",
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.3225:NZ_CP142860.1:3066999"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|hydA": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.2762:NZ_CP142860.1:2636929"
+],
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1|ldh": [
+"Caproiciproducens_sp_CPB_2_CPB-2_GCF_036287215.1.CDS.3579:NZ_CP142860.1:3375464"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|pta": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.88:NZ_CP035283.1:76448"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|etfA": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.462:NZ_CP035283.1:392986",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1298:NZ_CP035283.1:1211682",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1445:NZ_CP035283.1:1336639",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2214:NZ_CP035283.1:2081697",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2448:NZ_CP035283.1:2307920",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3058:NZ_CP035283.1:2856500"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|crt": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.516:NZ_CP035283.1:455026",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.853:NZ_CP035283.1:791859",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.997:NZ_CP035283.1:932429",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1014:NZ_CP035283.1:949401",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1441:NZ_CP035283.1:1332735",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3049:NZ_CP035283.1:2850305"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|thl": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.685:NZ_CP035283.1:617447",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1440:NZ_CP035283.1:1331512",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2710:NZ_CP035283.1:2539894"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|adh": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.750:NZ_CP035283.1:683630",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1047:NZ_CP035283.1:986651",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2057:NZ_CP035283.1:1922754",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2252:NZ_CP035283.1:2120709",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2735:NZ_CP035283.1:2559398",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3041:NZ_CP035283.1:2841455"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|gatD": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.775:NZ_CP035283.1:711466"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|bcd": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.817:NZ_CP035283.1:756702",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.818:NZ_CP035283.1:757083",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.850:NZ_CP035283.1:788241",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1003:NZ_CP035283.1:939424",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1018:NZ_CP035283.1:953582",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1299:NZ_CP035283.1:1212740",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1443:NZ_CP035283.1:1334502",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2083:NZ_CP035283.1:1953192",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2219:NZ_CP035283.1:2086332",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2990:NZ_CP035283.1:2795149",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3046:NZ_CP035283.1:2846890"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|cat": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1016:NZ_CP035283.1:950403",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1446:NZ_CP035283.1:1339385",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1490:NZ_CP035283.1:1383549"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|hbd": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1170:NZ_CP035283.1:1108012",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1442:NZ_CP035283.1:1333546",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2211:NZ_CP035283.1:2076460"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|lctP": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1216:NZ_CP035283.1:1147614"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|etfB": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1297:NZ_CP035283.1:1210859",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1444:NZ_CP035283.1:1335838",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2215:NZ_CP035283.1:2082497",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2450:NZ_CP035283.1:2308709",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3057:NZ_CP035283.1:2855707"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|atpA": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1857:NZ_CP035283.1:1748677",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2900:NZ_CP035283.1:2709009"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|ack": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.1860:NZ_CP035283.1:1753971"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|nfnB": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2058:NZ_CP035283.1:1923701",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2094:NZ_CP035283.1:1967620"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|nfnA": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2059:NZ_CP035283.1:1924667",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2095:NZ_CP035283.1:1968461"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|pflB": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2070:NZ_CP035283.1:1936302"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|pfor": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2076:NZ_CP035283.1:1940564",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2213:NZ_CP035283.1:2080538",
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3426:NZ_CP035283.1:3184242"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|agaZ": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2527:NZ_CP035283.1:2374218"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|kbaY": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2529:NZ_CP035283.1:2375228"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|rnfB": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2675:NZ_CP035283.1:2508019"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|rnfA": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2676:NZ_CP035283.1:2508644"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|rnfE": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2677:NZ_CP035283.1:2509348"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|rnfG": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2678:NZ_CP035283.1:2509907"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|rnfD": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2679:NZ_CP035283.1:2510853"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|rnfC": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.2680:NZ_CP035283.1:2512193"
+],
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1|ldh": [
+"Caproiciproducens_sp_NJN_50_NJN-50_GCF_004103755.1.CDS.3387:NZ_CP035283.1:3146971"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|pfor": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.46:NZ_CP196862.1:48628"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|adh": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.352:NZ_CP196862.1:346942",
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1488:NZ_CP196862.1:1414788"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|ldh": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.359:NZ_CP196862.1:352089",
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1551:NZ_CP196862.1:1466057",
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.2302:NZ_CP196862.1:2210283"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|echA": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.671:NZ_CP196862.1:653841"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|echE": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.675:NZ_CP196862.1:657432"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|pta": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1183:NZ_CP196862.1:1100736"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|atpA": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1653:NZ_CP196862.1:1571246"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|ack": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1756:NZ_CP196862.1:1673357"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|nfnB": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1950:NZ_CP196862.1:1863870"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|nfnA": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1951:NZ_CP196862.1:1864711"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|etfA": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1957:NZ_CP196862.1:1870332"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|etfB": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1958:NZ_CP196862.1:1871134"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|bcd": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1959:NZ_CP196862.1:1872301"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|hbd": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1960:NZ_CP196862.1:1873177"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|crt": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1961:NZ_CP196862.1:1874046"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|thl": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.1962:NZ_CP196862.1:1875384"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|cat": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.2040:NZ_CP196862.1:1946820"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|hydA": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.2387:NZ_CP196862.1:2290001"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|hydB": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.2388:NZ_CP196862.1:2291880"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|hydC": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.2389:NZ_CP196862.1:2292358"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|pflB": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.2467:NZ_CP196862.1:2376083"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|gatD": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.3076:NZ_CP196862.1:2979023"
+],
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1|kbaY": [
+"Caproiciproducens_sp_LBM24188_LBM24188_GCF_054130445.1.CDS.3078:NZ_CP196862.1:2981391"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|adh": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.82:NZ_JAPOHA010000001.1:80764",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.505:NZ_JAPOHA010000011.1:35818",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.1764:NZ_JAPOHA010000004.1:1244"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|rnfB": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.291:NZ_JAPOHA010000001.1:294269"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|rnfA": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.292:NZ_JAPOHA010000001.1:294888",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.721:NZ_JAPOHA010000013.1:54367"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|rnfE": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.293:NZ_JAPOHA010000001.1:295574"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|rnfG": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.294:NZ_JAPOHA010000001.1:296130"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|rnfD": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.295:NZ_JAPOHA010000001.1:297077"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|rnfC": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.296:NZ_JAPOHA010000001.1:298408"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|echE": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.347:NZ_JAPOHA010000010.1:6641"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|echA": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.351:NZ_JAPOHA010000010.1:10338"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|pfor": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.439:NZ_JAPOHA010000010.1:92138",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.1489:NZ_JAPOHA010000003.1:60256"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|cat": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.519:NZ_JAPOHA010000011.1:45587",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2577:NZ_JAPOHA010000007.1:148068"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|hydA": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.668:NZ_JAPOHA010000013.1:10137"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|hydB": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.669:NZ_JAPOHA010000013.1:12016",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2199:NZ_JAPOHA010000005.1:161764"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|hydC": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.670:NZ_JAPOHA010000013.1:12494",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2198:NZ_JAPOHA010000005.1:161379"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|ldh": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.690:NZ_JAPOHA010000013.1:28732",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2386:NZ_JAPOHA010000006.1:150231"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|gatC": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.756:NZ_JAPOHA010000014.1:10390"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|agaZ": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.944:NZ_JAPOHA010000017.1:13425"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|kbaY": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.951:NZ_JAPOHA010000017.1:22578"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|pflB": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.1070:NZ_JAPOHA010000002.1:21362",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2565:NZ_JAPOHA010000007.1:131323"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|atpA": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.1076:NZ_JAPOHA010000002.1:26866",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2900:NZ_JAPOHA010000009.1:84936"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|thl": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.1902:NZ_JAPOHA010000004.1:140269",
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2571:NZ_JAPOHA010000007.1:140219"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|crt": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2572:NZ_JAPOHA010000007.1:141441"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|hbd": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2573:NZ_JAPOHA010000007.1:142260"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|bcd": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2574:NZ_JAPOHA010000007.1:143136"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|etfB": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2575:NZ_JAPOHA010000007.1:144306"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|etfA": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2576:NZ_JAPOHA010000007.1:145107"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|nfnA": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2620:NZ_JAPOHA010000007.1:185343"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|nfnB": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2621:NZ_JAPOHA010000007.1:186184"
+],
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1|ack": [
+"Caproiciproducens_galactitolivorans_YR-4_GCF_026672255.1.CDS.2897:NZ_JAPOHA010000009.1:79701"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|cat": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.212:NZ_CP020705.1:215022",
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1355:NZ_CP020705.1:1300157"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|etfB": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.374:NZ_CP020705.1:375122"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|etfA": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.375:NZ_CP020705.1:375938"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|bcd": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.376:NZ_CP020705.1:376970"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|atpA": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.386:NZ_CP020705.1:384476"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|adh": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.546:NZ_CP020705.1:533948",
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.653:NZ_CP020705.1:637226"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|ack": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.716:NZ_CP020705.1:702657"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|nfnA": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1052:NZ_CP020705.1:995733"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|nfnB": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1053:NZ_CP020705.1:996574"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|rnfC": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1331:NZ_CP020705.1:1274553"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|rnfD": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1332:NZ_CP020705.1:1275893"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|rnfG": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1333:NZ_CP020705.1:1276837"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|rnfE": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1334:NZ_CP020705.1:1277415"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|rnfA": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1335:NZ_CP020705.1:1278215"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|rnfB": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1336:NZ_CP020705.1:1278839"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|hbd": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1358:NZ_CP020705.1:1303124"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|crt": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1359:NZ_CP020705.1:1303949"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|thl": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1360:NZ_CP020705.1:1305173"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|pta": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1678:NZ_CP020705.1:1591731"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|pfor": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1965:NZ_CP020705.1:1844275"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|ldh": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.1997:NZ_CP020705.1:1881748",
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.2127:NZ_CP020705.1:1999715"
+],
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1|pflB": [
+"Ruminococcaceae_bacterium_CPB6_CPB6_GCF_002119605.1.CDS.2138:NZ_CP020705.1:2012650"
+]
+}
+}
