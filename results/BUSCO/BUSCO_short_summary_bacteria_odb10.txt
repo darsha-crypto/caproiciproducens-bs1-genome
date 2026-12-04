@@ -1,0 +1,31 @@
+# BUSCO version is: 5.8.3 
+# The lineage dataset is: bacteria_odb10 (Creation date: 2024-01-08, number of genomes: 4085, number of BUSCOs: 124)
+# Summarized benchmarking in BUSCO notation for file /tmp/bcg/genome.fna
+# BUSCO was run in mode: prok_genome_prod
+# Gene predictor used: prodigal
+
+	***** Results: *****
+
+	C:95.2%[S:90.3%,D:4.8%],F:1.6%,M:3.2%,n:124	   
+	118	Complete BUSCOs (C)			   
+	112	Complete and single-copy BUSCOs (S)	   
+	6	Complete and duplicated BUSCOs (D)	   
+	2	Fragmented BUSCOs (F)			   
+	4	Missing BUSCOs (M)			   
+	124	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	2	Number of scaffolds
+	2	Number of contigs
+	2622912	Total length
+	0.000%	Percent gaps
+	2 MB	Scaffold N50
+	2 MB	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	prodigal: 2.6.3
+	python: sys.version_info(major=3, minor=13, micro=16, releaselevel='final', serial=0)
+	busco: 5.8.3

@@ -1,0 +1,31 @@
+# BUSCO version is: 5.8.3 
+# The lineage dataset is: clostridia_odb10 (Creation date: 2024-01-08, number of genomes: 385, number of BUSCOs: 247)
+# Summarized benchmarking in BUSCO notation for file /tmp/bcg/genome.fna
+# BUSCO was run in mode: prok_genome_prod
+# Gene predictor used: prodigal
+
+	***** Results: *****
+
+	C:99.2%[S:98.0%,D:1.2%],F:0.0%,M:0.8%,n:247	   
+	245	Complete BUSCOs (C)			   
+	242	Complete and single-copy BUSCOs (S)	   
+	3	Complete and duplicated BUSCOs (D)	   
+	0	Fragmented BUSCOs (F)			   
+	2	Missing BUSCOs (M)			   
+	247	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	2	Number of scaffolds
+	2	Number of contigs
+	2622912	Total length
+	0.000%	Percent gaps
+	2 MB	Scaffold N50
+	2 MB	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	prodigal: 2.6.3
+	python: sys.version_info(major=3, minor=13, micro=16, releaselevel='final', serial=0)
+	busco: 5.8.3

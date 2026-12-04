@@ -27,7 +27,7 @@ def mid(r):
 def nice(v, step):
     return step * np.ceil(v / step)
 pb, out = sys.argv[1:3]; rna = sys.argv[3:5] if len(sys.argv) > 4 else None
-COL = "#2b7a8c"
+COL = "#7b3f61"
 n = 4 if rna else 3
 fig, axs = plt.subplots(1, n, figsize=(7.2, 2.3), gridspec_kw={"width_ratios": [1.4, 1, 1.2] + ([1.1] if rna else []), "wspace": 0.45})
 # a
@@ -63,7 +63,7 @@ ax.set_xlabel("Position in read (kb)"); ax.set_ylabel("Base quality (Phred)")
 # d
 if rna:
     ax = axs[3]
-    for f, c, lab in zip(rna, ("#2b7a8c", "#b07aa1"), ("Read 1", "Read 2")):
+    for f, c, lab in zip(rna, ("#7b3f61", "#d97706"), ("Read 1", "Read 2")):
         B = module(f, "Per base sequence quality"); x = [mid(r[0]) for r in B]
         ax.plot(x, [float(r[1]) for r in B], color=c, lw=1.1, label=lab)
         ax.fill_between(x, [float(r[3]) for r in B], [float(r[4]) for r in B], color=c, alpha=0.15, lw=0)

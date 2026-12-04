@@ -53,7 +53,7 @@ for grp in groups:
 nR, nC = len(rows), len(order)
 fig = plt.figure(figsize=(7.2, 8.4))
 ax = fig.add_axes([0.33, 0.02, 0.66, 0.80])
-cols = {0: "white", 1: "#2b7a8c", 2: "#0d3f4c"}
+cols = {0: "white", 1: "#7b3f61", 2: "#4a1f3d"}
 for i, (grp, gene, desc) in enumerate(rows):
     y = nR - i
     if grp:
@@ -67,9 +67,9 @@ for i, (grp, gene, desc) in enumerate(rows):
 for j, g in enumerate(order):
     foc = g == FOCAL
     ax.text(j + 0.5, nR + 1.4, lab(gen[g]), rotation=70, ha="left", va="bottom", fontsize=5.8,
-            color="#c0392b" if foc else "black", rotation_mode="anchor")
+            color="#d97706" if foc else "black", rotation_mode="anchor")
     if gen[g]["set"] == "pangenome":
-        ax.add_patch(plt.Rectangle((j + 0.06, nR + 0.6), 0.88, 0.45, fc="#2b7a8c", ec="none"))
+        ax.add_patch(plt.Rectangle((j + 0.06, nR + 0.6), 0.88, 0.45, fc="#7b3f61", ec="none"))
 ax.set_xlim(-0.2, nC + 0.2); ax.set_ylim(0.3, nR + 1.2)
 ax.axis("off")
 # legend
@@ -78,7 +78,7 @@ ax.add_patch(plt.Rectangle((nC - 6.0, -0.9), 0.6, 0.6, fc=cols[1], ec="#b3b3b3",
 ax.text(nC - 5.25, -0.6, "1 copy", va="center", fontsize=5.6)
 ax.add_patch(plt.Rectangle((nC - 3.6, -0.9), 0.6, 0.6, fc=cols[2], ec="#b3b3b3", lw=0.4, clip_on=False))
 ax.text(nC - 2.85, -0.6, "≥2 copies (number)", va="center", fontsize=5.6)
-ax.text(-0.3, nR + 0.82, "Genus pangenome", ha="right", va="center", fontsize=5.8, color="#2b7a8c")
+ax.text(-0.3, nR + 0.82, "Genus pangenome", ha="right", va="center", fontsize=5.8, color="#7b3f61")
 for ext in ("png", "pdf", "svg"):
     fig.savefig(f"results/figures/Fig6_chain_elongation_genes.{ext}", dpi=600 if ext == "png" else None, bbox_inches="tight")
 print("rows", nR, "cols", nC)

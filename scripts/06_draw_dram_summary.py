@@ -16,7 +16,7 @@ src, out = sys.argv[1:3]
 h, v = list(csv.reader(open(src), delimiter="\t"))[:2]
 num = [(k, float(x)) for k, x in zip(h[1:], v[1:]) if x not in ("True", "False")]
 boo = [k for k, x in zip(h[1:], v[1:]) if x == "True"]
-CAT = {"energy": "#1f6f8b", "carbon": "#6a9f58", "etc": "#d08c2f"}
+CAT = {"energy": "#7b3f61", "carbon": "#6b8e23", "etc": "#d97706"}
 def cat(k):
     if k.startswith("Complex"): return "etc"
     if "Methanogenesis" in k or "Acetyl-CoA pathway" in k or "Wood-Ljungdahl" in k: return "energy"
@@ -64,7 +64,7 @@ for k in boo:
     g, t = lab.get(k, (k.split(": ")[0], k.split(": ", 1)[1]))
     if g != last:
         axb.text(0.0, yy, g, fontsize=7, fontweight="bold", color="#333333", va="center", transform=axb.transAxes); yy -= 0.075; last = g
-    axb.add_patch(plt.Rectangle((0.01, yy - 0.022), 0.035, 0.044, color="#1b7837", transform=axb.transAxes))
+    axb.add_patch(plt.Rectangle((0.01, yy - 0.022), 0.035, 0.044, color="#4a5d23", transform=axb.transAxes))
     axb.text(0.065, yy, t, fontsize=6.6, va="center", transform=axb.transAxes, wrap=True); yy -= 0.075
     if g == last and k == boo[-1]: pass
 axb.text(0.0, max(yy - 0.04, 0.02), f"Not detected: {len(h) - 1 - len(mods) - len(boo)} other DRAM modules and functions\n(CAZymes, sulfur and other N metabolism, reductases,\nphotosynthesis, other SCFA/alcohol conversions).",

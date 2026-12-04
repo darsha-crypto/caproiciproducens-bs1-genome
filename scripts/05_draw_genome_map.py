@@ -26,7 +26,7 @@ for l in open(gff):
     c = l.rstrip("\n").split("\t"); a = dict(x.strip().split("=", 1) for x in c[8].split(";") if "=" in x)
     if c[2] == "gene": genes[a["ID"]] = (c[0], int(c[3]) - 1, int(c[4]), c[6], a.get("product", ""))
     if c[2] == "CDS": cds.add(a["Parent"].replace("_mRNA", ""))
-C = {"cds": "#2b5c8a", "tRNA": "#c0392b", "rRNA": "#8e44ad", "gcp": "#4d4d4d", "gcn": "#9e9e9e", "skp": "#1b9e77", "skn": "#d95f02"}
+C = {"cds": "#7b3f61", "tRNA": "#d97706", "rRNA": "#be185d", "gcp": "#4a1f3d", "gcn": "#9e9e9e", "skp": "#4d7c0f", "skn": "#c2410c"}
 
 def draw(ax, rid, label, W, S, tick, major, fmt, rna_pad, size):
     seq = seqs[rid]; L = len(seq)

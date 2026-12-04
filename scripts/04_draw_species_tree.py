@@ -55,24 +55,24 @@ ys = {c: i + 1 for i, c in enumerate(tree.get_terminals())}
 for c, y in ys.items():
     g = gen[J["users"][c.name]]; foc = g["kbase_ref"] == FOCAL
     ax.text(tree.distance(c) + xmax * 0.012, y, label(g), va="center", fontsize=6.4,
-            color="#c0392b" if foc else "black", fontweight="bold" if foc else "normal")
+            color="#d97706" if foc else "black", fontweight="bold" if foc else "normal")
     ax.plot(tree.distance(c), y, "s" if g["set"] == "pangenome" else "o", ms=3.2,
-            mfc="#2b7a8c" if g["set"] == "pangenome" else "white", mec="#2b7a8c", mew=0.7, zorder=5)
+            mfc="#7b3f61" if g["set"] == "pangenome" else "white", mec="#7b3f61", mew=0.7, zorder=5)
 def ny(cl): return ys[cl] if cl.is_terminal() else (ny(cl.clades[0]) + ny(cl.clades[-1])) / 2
 for cl in tree.get_nonterminals():
     if cl.confidence is not None and cl != tree.root and cl.confidence >= 0.9:
         ax.text(tree.distance(cl) - xmax * 0.008, ny(cl) - 0.3, f"{cl.confidence:.2f}".rstrip("0").rstrip("."), fontsize=5, ha="right", va="bottom", color="#555555")
 for l in ax.get_lines(): l.set_linewidth(0.8)
 for cc in ax.collections: cc.set_linewidth(0.8)
-for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
-ax.set_yticks([]); ax.set_ylabel(""); ax.set_xlabel("Substitutions per site", fontsize=7)
-ax.set_xlim(-xmax * 0.02, xmax * 1.8); ax.set_ylim(len(ys) + 0.8, 0.2)
-step = 0.1 if xmax > 0.3 else 0.05
-xend = step * math.ceil(xmax / step - 1e-9)
-ax.set_xticks(np.round(np.arange(0, xend + 1e-9, step), 2)); ax.spines["bottom"].set_bounds(0, xend)
-ax.tick_params(axis="x", labelsize=6, direction="in")
-ax.plot([], [], "s", ms=3.2, mfc="#2b7a8c", mec="#2b7a8c", label="Genus pangenome (10 genomes)")
-ax.plot([], [], "o", ms=3.2, mfc="white", mec="#2b7a8c", label="Other chain-elongating bacteria")
+for s in ("top", "right", "left", "bottom"): ax.spines[s].set_visible(False)
+ax.set_yticks([]); ax.set_ylabel(""); ax.set_xticks([]); ax.set_xlabel("")
+ax.set_xlim(-xmax * 0.02, xmax * 1.8); ax.set_ylim(len(ys) + 1.2, 0.2)
+SB = 0.1 if xmax > 0.4 else 0.05  # scale bar in substitutions per site
+yb = len(ys) + 0.7
+ax.plot([0, SB], [yb, yb], color="black", lw=0.9, solid_capstyle="butt")
+ax.text(SB / 2, yb - 0.25, f"{SB:g}", ha="center", va="bottom", fontsize=6)
+ax.plot([], [], "s", ms=3.2, mfc="#7b3f61", mec="#7b3f61", label="Genus pangenome (10 genomes)")
+ax.plot([], [], "o", ms=3.2, mfc="white", mec="#7b3f61", label="Other chain-elongating bacteria")
 ax.legend(loc="upper left", frameon=False, fontsize=6, handletextpad=0.3)
 ax.text(-0.01, 1.0, "a", transform=ax.transAxes, fontsize=10, fontweight="bold", va="top")
 Phylo.write(tree, os.path.join(a.out, "Fig2_species_tree.nwk"), "newick")
@@ -97,7 +97,7 @@ with open("results/ani/FastANI_matrix_Caproiciproducens_mean_reciprocal.tsv", "w
     f.write("genome\t" + "\t".join(gen[r]["assembly_accession"] for r in pg) + "\n")
     for i, r in enumerate(pg): f.write(gen[r]["assembly_accession"] + "\t" + "\t".join("NA" if np.isnan(x) else f"{x:.2f}" for x in A[i]) + "\n")
 bounds = [75, 80, 85, 90, 95, 97, 99, 100.01]
-cmap = ListedColormap(["#f7fbff", "#d6e6f4", "#a6cbe3", "#6aaed6", "#2b7bba", "#0b559f", "#08306b"]); cmap.set_bad("#e6e6e6")
+cmap = ListedColormap(["#fff7f3", "#fde0dd", "#fcc5c0", "#fa9fb5", "#f768a1", "#c51b8a", "#7a0177"]); cmap.set_bad("#e6e6e6")
 norm = BoundaryNorm(bounds, cmap.N)
 axb = fig.add_axes([0.30, 0.04, 0.38, 0.36])
 axb.imshow(np.ma.masked_invalid(A), cmap=cmap, norm=norm, aspect="equal")
@@ -110,9 +110,9 @@ labs = [label(gen[r], short=True) for r in pg]
 axb.set_xticks(range(n)); axb.set_xticklabels(labs, rotation=55, ha="right", fontsize=5.8)
 axb.set_yticks(range(n)); axb.set_yticklabels(labs, fontsize=5.8)
 for t, r in zip(axb.get_yticklabels(), pg):
-    if r == FOCAL: t.set_color("#c0392b")
+    if r == FOCAL: t.set_color("#d97706")
 for t, r in zip(axb.get_xticklabels(), pg):
-    if r == FOCAL: t.set_color("#c0392b")
+    if r == FOCAL: t.set_color("#d97706")
 axb.tick_params(length=0)
 for s_ in axb.spines.values(): s_.set_visible(False)
 cax = fig.add_axes([0.71, 0.12, 0.012, 0.22])

@@ -75,7 +75,7 @@ for j, f in enumerate(F):
 P = (M > 0).astype(int)
 ng = P.sum(0)
 cls = np.where(ng == G, "core", np.where(ng == 1, "singleton", "accessory"))
-COL = {"core": "#2b5c8a", "accessory": "#8fb3d9", "singleton": "#e3a23b"}
+COL = {"core": "#7b3f61", "accessory": "#d9b8cc", "singleton": "#6b8e23"}
 
 # genome clustering on family presence (Jaccard)
 Z = linkage(pdist(P, "jaccard"), "average")
@@ -116,19 +116,19 @@ def fig_circular():
         r = r0 + k * dr
         pres = P[gidx, forder].astype(bool)
         is_k2 = refs[gidx] == FOCAL
-        ax.bar(theta[pres], dr * 0.86, width=w, bottom=r, color="#c0392b" if is_k2 else "#33475b", linewidth=0, rasterized=True)
+        ax.bar(theta[pres], dr * 0.86, width=w, bottom=r, color="#d97706" if is_k2 else "#4a1f3d", linewidth=0, rasterized=True)
         ax.bar(theta[~pres], dr * 0.86, width=w, bottom=r, color="#eef1f4", linewidth=0, rasterized=True)
         # label right-aligned, just left of where the ring starts (12 o'clock)
         y = r + dr * 0.43; x = 0.12
         ax.text(2 * np.pi - np.arctan2(x, y), np.hypot(x, y), short(refs[gidx]), ha="right", va="center", fontsize=5.4,
-                fontweight="bold" if is_k2 else "normal", color="#c0392b" if is_k2 else "black")
+                fontweight="bold" if is_k2 else "normal", color="#d97706" if is_k2 else "black")
     rc = r0 + G * dr + 0.15
     ax.bar(theta, 0.35, width=w, bottom=rc, color=[COL[c] for c in cls[forder]], linewidth=0, rasterized=True)
     ax.set_ylim(0, rc + 0.5); ax.axis("off")
     ax.text(0, 0, f"{G} genomes\n{len(F):,} gene families\n\ncore {summ['core']:,}\naccessory {summ['accessory']:,}\nsingleton {summ['singleton']:,}",
             ha="center", va="center", fontsize=7.5)
     fig.legend(handles=[Patch(color=COL[c], label=c) for c in ("core", "accessory", "singleton")] +
-               [Patch(color="#33475b", label="family present"), Patch(color="#c0392b", label=f"present in {_st(FOCAL_NAME)}")],
+               [Patch(color="#4a1f3d", label="family present"), Patch(color="#d97706", label=f"present in {_st(FOCAL_NAME)}")],
                loc="lower center", ncol=5, frameon=False, fontsize=6.5, bbox_to_anchor=(0.5, 0.01))
     save(fig, "OptionA_circular")
 
@@ -141,7 +141,7 @@ def fig_heatmap():
     axh = fig.add_axes([0.085, 0.12, 0.50, 0.72])
     leaves = dn["leaves"][::-1]
     img = P[leaves][:, forder]
-    axh.imshow(img, aspect="auto", cmap=matplotlib.colors.ListedColormap(["#eef1f4", "#33475b"]), interpolation="nearest")
+    axh.imshow(img, aspect="auto", cmap=matplotlib.colors.ListedColormap(["#eef1f4", "#4a1f3d"]), interpolation="nearest")
     axh.set_yticks(range(G)); axh.set_yticklabels([label(refs[i]) for i in leaves], fontsize=6)
     axh.yaxis.tick_right(); axh.tick_params(axis="y", length=0, pad=2)
     axh.set_xticks([])
@@ -151,7 +151,7 @@ def fig_heatmap():
     axs.axis("off")
     axh.set_xlabel(f"Gene families (n = {len(F):,}), ordered core → accessory → singleton", fontsize=6.5)
     for i, lab in enumerate(axh.get_yticklabels()):
-        if refs[leaves[i]] == FOCAL: lab.set_fontweight("bold"); lab.set_color("#c0392b")
+        if refs[leaves[i]] == FOCAL: lab.set_fontweight("bold"); lab.set_color("#d97706")
     axb = fig.add_axes([0.83, 0.12, 0.16, 0.72])
     y = np.arange(G)
     c = np.array([per[refs[i]]["core"] for i in leaves]); a = np.array([per[refs[i]]["acc"] for i in leaves]); s = np.array([per[refs[i]]["sing"] for i in leaves])
@@ -179,12 +179,12 @@ def fig_upset():
     for i, (p, _) in enumerate(top):
         ys = [r for r, gidx in enumerate(rows) if p[gidx]]
         axm.scatter([i] * G, range(G), s=14, color="#e1e5ea", zorder=1)
-        axm.scatter([i] * len(ys), ys, s=14, color="#c0392b" if (len(ys) == 1 and refs[rows[ys[0]]] == FOCAL) else "#33475b", zorder=2)
-        if len(ys) > 1: axm.plot([i, i], [min(ys), max(ys)], color="#33475b", lw=1, zorder=1)
+        axm.scatter([i] * len(ys), ys, s=14, color="#d97706" if (len(ys) == 1 and refs[rows[ys[0]]] == FOCAL) else "#4a1f3d", zorder=2)
+        if len(ys) > 1: axm.plot([i, i], [min(ys), max(ys)], color="#4a1f3d", lw=1, zorder=1)
     axm.set_xlim(-0.6, len(top) - 0.4); axm.set_ylim(G - 0.5, -0.5); axm.set_xticks([])
     axm.set_yticks(range(G)); axm.set_yticklabels([label(refs[g]) for g in rows], fontsize=5.8)
     for i, t in enumerate(axm.get_yticklabels()):
-        if refs[rows[i]] == FOCAL: t.set_fontweight("bold"); t.set_color("#c0392b")
+        if refs[rows[i]] == FOCAL: t.set_fontweight("bold"); t.set_color("#d97706")
     axm.tick_params(axis="y", length=0); [axm.spines[k].set_visible(False) for k in axm.spines]
     for r in range(0, G, 2): axm.axhspan(r - 0.5, r + 0.5, color="#f6f7f9", zorder=0)
     sizes = [int(P[g].sum()) for g in rows]
@@ -223,7 +223,7 @@ def fig_cog():
         for k, gi in enumerate(o):
             cum_any |= Pb[gi]; cum_all &= Pb[gi]; pan[r, k] = cum_any.sum(); core[r, k] = cum_all.sum()
     n = np.arange(1, nG + 1)
-    for arr, col, lab in ((pan, "#33475b", "Pangenome"), (core, COL["core"], "Core genome")):
+    for arr, col, lab in ((pan, "#4a1f3d", "Pangenome"), (core, COL["core"], "Core genome")):
         lo, med, hi = np.percentile(arr, [2.5, 50, 97.5], axis=0)
         axa.fill_between(n, lo, hi, color=col, alpha=0.25, lw=0); axa.plot(n, med, color=col, lw=1.2, marker="o", ms=2.2, label=lab, clip_on=False, zorder=3)
     gamma, logk = np.polyfit(np.log(n), np.log(np.median(pan, axis=0)), 1)

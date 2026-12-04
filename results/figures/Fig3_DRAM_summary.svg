@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T10:47:37.906521</dc:date>
+    <dc:date>2026-12-04T11:12:21.189533</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -43,7 +43,7 @@ L 229.237011 224.096101
 L 229.237011 211.277482 
 L 219.239297 211.277482 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_4">
     <path d="M 219.239297 205.245192 
@@ -51,7 +51,7 @@ L 240.772835 205.245192
 L 240.772835 192.426573 
 L 219.239297 192.426573 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_5">
     <path d="M 219.239297 186.394282 
@@ -59,7 +59,7 @@ L 244.688024 186.394282
 L 244.688024 173.575664 
 L 219.239297 173.575664 
 z
-" clip-path="url(#paab2c74183)" style="fill: #d08c2f"/>
+" clip-path="url(#p70f37323f8)" style="fill: #d97706"/>
    </g>
    <g id="patch_6">
     <path d="M 219.239297 167.543373 
@@ -67,7 +67,7 @@ L 254.231297 167.543373
 L 254.231297 154.724755 
 L 219.239297 154.724755 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_7">
     <path d="M 219.239297 148.692464 
@@ -75,7 +75,7 @@ L 254.231297 148.692464
 L 254.231297 135.873846 
 L 219.239297 135.873846 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_8">
     <path d="M 219.239297 129.841555 
@@ -83,7 +83,7 @@ L 275.226497 129.841555
 L 275.226497 117.022937 
 L 219.239297 117.022937 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_9">
     <path d="M 219.239297 110.990646 
@@ -91,7 +91,7 @@ L 279.225583 110.990646
 L 279.225583 98.172028 
 L 219.239297 98.172028 
 z
-" clip-path="url(#paab2c74183)" style="fill: #1f6f8b"/>
+" clip-path="url(#p70f37323f8)" style="fill: #7b3f61"/>
    </g>
    <g id="patch_10">
     <path d="M 219.239297 92.139737 
@@ -99,7 +99,7 @@ L 299.221011 92.139737
 L 299.221011 79.321119 
 L 219.239297 79.321119 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_11">
     <path d="M 219.239297 73.288828 
@@ -107,7 +107,7 @@ L 321.034206 73.288828
 L 321.034206 60.47021 
 L 219.239297 60.47021 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="patch_12">
     <path d="M 219.239297 54.437919 
@@ -115,7 +115,7 @@ L 328.103297 54.437919
 L 328.103297 41.619301 
 L 219.239297 41.619301 
 z
-" clip-path="url(#paab2c74183)" style="fill: #d08c2f"/>
+" clip-path="url(#p70f37323f8)" style="fill: #d97706"/>
    </g>
    <g id="patch_13">
     <path d="M 219.239297 35.58701 
@@ -123,18 +123,18 @@ L 328.103297 35.58701
 L 328.103297 22.768392 
 L 219.239297 22.768392 
 z
-" clip-path="url(#paab2c74183)" style="fill: #6a9f58"/>
+" clip-path="url(#p70f37323f8)" style="fill: #6b8e23"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="md3f154a0b2" d="M 0 0 
+       <path id="m43df623846" d="M 0 0 
 L 0 -2 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#md3f154a0b2" x="219.239297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m43df623846" x="219.239297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
@@ -144,7 +144,7 @@ L 0 -2
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#md3f154a0b2" x="254.231297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m43df623846" x="254.231297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
@@ -154,7 +154,7 @@ L 0 -2
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#md3f154a0b2" x="289.223297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m43df623846" x="289.223297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
@@ -164,7 +164,7 @@ L 0 -2
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#md3f154a0b2" x="324.215297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m43df623846" x="324.215297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
@@ -174,7 +174,7 @@ L 0 -2
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#md3f154a0b2" x="359.207297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m43df623846" x="359.207297" y="227.112246" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
@@ -306,7 +306,7 @@ L 276.833177 201.991611
 L 276.833177 197.581611 
 L 264.233177 197.581611 
 z
-" style="fill: #1f6f8b; stroke: #1f6f8b; stroke-linejoin: miter"/>
+" style="fill: #7b3f61; stroke: #7b3f61; stroke-linejoin: miter"/>
     </g>
     <g id="text_30">
      <!-- C$_1$ fixation (acetyl-CoA pathways) -->
@@ -354,7 +354,7 @@ L 276.833177 211.054014
 L 276.833177 206.644014 
 L 264.233177 206.644014 
 z
-" style="fill: #6a9f58; stroke: #6a9f58; stroke-linejoin: miter"/>
+" style="fill: #6b8e23; stroke: #6b8e23; stroke-linejoin: miter"/>
     </g>
     <g id="text_31">
      <text style="font-size: 6.3px; font-family: 'Liberation Sans'; text-anchor: start" x="281.873177" y="211.054014" transform="rotate(-0 281.873177 211.054014)">Central carbon metabolism</text>
@@ -365,7 +365,7 @@ L 276.833177 220.116416
 L 276.833177 215.706416 
 L 264.233177 215.706416 
 z
-" style="fill: #d08c2f; stroke: #d08c2f; stroke-linejoin: miter"/>
+" style="fill: #d97706; stroke: #d97706; stroke-linejoin: miter"/>
     </g>
     <g id="text_32">
      <text style="font-size: 6.3px; font-family: 'Liberation Sans'; text-anchor: start" x="281.873177" y="220.116416" transform="rotate(-0 281.873177 220.116416)">ETC complexes</text>
@@ -379,7 +379,7 @@ L 392.825537 68.896566
 L 392.825537 59.772726 
 L 386.838017 59.772726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_20">
     <path d="M 386.838017 100.000566 
@@ -387,7 +387,7 @@ L 392.825537 100.000566
 L 392.825537 90.876726 
 L 386.838017 90.876726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_21">
     <path d="M 386.838017 115.552566 
@@ -395,7 +395,7 @@ L 392.825537 115.552566
 L 392.825537 106.428726 
 L 386.838017 106.428726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
     <path d="M 386.838017 146.656566 
@@ -403,7 +403,7 @@ L 392.825537 146.656566
 L 392.825537 137.532726 
 L 386.838017 137.532726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_23">
     <path d="M 386.838017 162.208566 
@@ -411,7 +411,7 @@ L 392.825537 162.208566
 L 392.825537 153.084726 
 L 386.838017 153.084726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_24">
     <path d="M 386.838017 177.760566 
@@ -419,7 +419,7 @@ L 392.825537 177.760566
 L 392.825537 168.636726 
 L 386.838017 168.636726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_25">
     <path d="M 386.838017 193.312566 
@@ -427,7 +427,7 @@ L 392.825537 193.312566
 L 392.825537 184.188726 
 L 386.838017 184.188726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="patch_26">
     <path d="M 386.838017 208.864566 
@@ -435,7 +435,7 @@ L 392.825537 208.864566
 L 392.825537 199.740726 
 L 386.838017 199.740726 
 z
-" clip-path="url(#pfdcf29f474)" style="fill: #1b7837; stroke: #1b7837; stroke-linejoin: miter"/>
+" clip-path="url(#pc246668103)" style="fill: #4a5d23; stroke: #4a5d23; stroke-linejoin: miter"/>
    </g>
    <g id="text_33">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Liberation Sans'; text-anchor: start" x="385.127297" y="31.433251" transform="rotate(-0 385.127297 31.433251)">Functions detected by DRAM</text>
@@ -485,10 +485,10 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="paab2c74183">
+  <clipPath id="p70f37323f8">
    <rect x="219.239297" y="19.752246" width="139.968" height="207.36"/>
   </clipPath>
-  <clipPath id="pfdcf29f474">
+  <clipPath id="pc246668103">
    <rect x="385.127297" y="19.752246" width="171.072" height="207.36"/>
   </clipPath>
  </defs>
